@@ -1,0 +1,4018 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2024-01-28 07:18+0600\n"
+"PO-Revision-Date: 2021-08-16 00:25+0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.2.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: node_modules\n"
+"X-Poedit-SearchPathExcluded-1: .git\n"
+"X-Poedit-SearchPathExcluded-2: assets\n"
+"X-Poedit-SearchPathExcluded-3: vendor\n"
+
+#: common/functions.php:408 common/functions.php:420
+msgid "Circle Options"
+msgstr ""
+
+#: common/functions.php:430
+msgid "Enable Gradient Color?"
+msgstr ""
+
+#: common/functions.php:432 elementor-options/about-eleven-option.php:129
+#: elementor-options/about-two-option.php:125
+#: elementor-options/blog-option.php:100
+#: elementor-options/faq-one-option.php:79
+#: elementor-options/faq-two-option.php:48
+#: elementor-options/header-option.php:255
+#: elementor-options/header-option.php:267
+#: elementor-options/header-option.php:351
+#: includes/Widgets/SidebarNavmenu.php:108
+msgid "Yes"
+msgstr ""
+
+#: common/functions.php:433 elementor-options/about-eleven-option.php:130
+#: elementor-options/about-two-option.php:126
+#: elementor-options/blog-option.php:101
+#: elementor-options/faq-one-option.php:80
+#: elementor-options/faq-two-option.php:49
+#: elementor-options/header-option.php:256
+#: elementor-options/header-option.php:268
+#: elementor-options/header-option.php:352
+#: includes/Widgets/SidebarNavmenu.php:109
+msgid "No"
+msgstr ""
+
+#: common/functions.php:452
+msgid "Gradient Lists"
+msgstr ""
+
+#: common/functions.php:487
+msgid "Thickness"
+msgstr ""
+
+#: common/functions.php:507
+msgid "Size"
+msgstr ""
+
+#: common/functions.php:527
+msgid "Angel"
+msgstr ""
+
+#: common/functions.php:547
+msgid "Line Cap"
+msgstr ""
+
+#: common/functions.php:551
+msgid "Butt"
+msgstr ""
+
+#: common/functions.php:552
+msgid "Round"
+msgstr ""
+
+#: common/functions.php:553
+msgid "Square"
+msgstr ""
+
+#: common/functions.php:662 common/functions.php:673
+msgid "Slider Options"
+msgstr ""
+
+#: common/functions.php:695
+msgid "AutoPlay Delay"
+msgstr ""
+
+#: common/functions.php:752
+msgid "AutoPlay On Hover"
+msgstr ""
+
+#: common/functions.php:831
+msgid "Smart Speed"
+msgstr ""
+
+#: common/functions.php:853
+msgid "Slide Items"
+msgstr ""
+
+#: common/functions.php:873 common/functions.php:936
+msgid "Margin"
+msgstr ""
+
+#: common/functions.php:896
+msgid "Screen Size"
+msgstr ""
+
+#: common/functions.php:916
+msgid "Slide Item"
+msgstr ""
+
+#: common/functions.php:956
+msgid "Breakpoints"
+msgstr ""
+
+#: common/functions.php:988
+msgid " Padding"
+msgstr ""
+
+#: common/functions.php:1003 common/functions.php:1300
+msgid " Margin"
+msgstr ""
+
+#: common/functions.php:1033 common/functions.php:1272
+msgid "Color"
+msgstr ""
+
+#: common/functions.php:1067 common/functions.php:1315
+msgid "Padding"
+msgstr ""
+
+#: common/functions.php:1104 common/functions.php:1341
+msgid "Border Radius"
+msgstr ""
+
+#: common/functions.php:1143
+msgid "Normal"
+msgstr ""
+
+#: common/functions.php:1153 common/functions.php:1194
+msgid "Text Color"
+msgstr ""
+
+#: common/functions.php:1168 common/functions.php:1208
+#: common/functions.php:1286
+msgid "Background Color"
+msgstr ""
+
+#: common/functions.php:1184
+msgid "Hover"
+msgstr ""
+
+#: common/functions.php:1222
+msgid "Border Color"
+msgstr ""
+
+#: common/functions.php:1605
+msgid "Column Options"
+msgstr ""
+
+#: common/functions.php:1617
+msgid "Column Width %"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:7
+#: elementor-options/about-eleven-option.php:7
+#: elementor-options/about-five-option.php:7
+#: elementor-options/about-five-option.php:82
+#: elementor-options/about-four-option.php:7
+#: elementor-options/about-fourteen-option.php:7
+#: elementor-options/about-nine-option.php:7
+#: elementor-options/about-one-option.php:7
+#: elementor-options/about-seven-option.php:7
+#: elementor-options/about-six-option.php:7
+#: elementor-options/about-ten-option.php:7
+#: elementor-options/about-ten-option.php:67
+#: elementor-options/about-thirteen-option.php:7
+#: elementor-options/about-three-option.php:7
+#: elementor-options/about-twelve-option.php:7
+#: elementor-options/about-twelve-option.php:74
+#: elementor-options/about-two-option.php:7
+#: elementor-options/award-one-option.php:7
+#: elementor-options/banner-one-option.php:6
+#: elementor-options/banner-three-option.php:6
+#: elementor-options/banner-two-option.php:6
+#: elementor-options/benefit-one-option.php:7
+#: elementor-options/call-to-action-four-option.php:6
+#: elementor-options/call-to-action-one-option.php:6
+#: elementor-options/call-to-action-three-option.php:6
+#: elementor-options/call-to-action-two-option.php:6
+#: elementor-options/certificate-one-option.php:7
+#: elementor-options/certificate-one-option.php:32
+#: elementor-options/concept-one-option.php:7
+#: elementor-options/concept-two-option.php:7
+#: elementor-options/contact-form-two-option.php:84
+#: elementor-options/contact-info-one-option.php:6
+#: elementor-options/contact-info-one-option.php:24
+#: elementor-options/contact-info-one-option.php:65
+#: elementor-options/counter-one-option.php:7
+#: elementor-options/counter-two-option.php:7
+#: elementor-options/document-one-option.php:7
+#: elementor-options/document-two-option.php:7
+#: elementor-options/error-page-option.php:6
+#: elementor-options/faq-one-option.php:7
+#: elementor-options/faq-two-option.php:7
+#: elementor-options/features-one-option.php:7
+#: elementor-options/features-two-option.php:7
+#: elementor-options/footer-contact-one-option.php:6
+#: elementor-options/footer-contact-one-option.php:41
+#: elementor-options/footer-copyright-one-option.php:6
+#: elementor-options/footer-copyright-two-option.php:6
+#: elementor-options/footer-gallery-one-option.php:6
+#: elementor-options/footer-news-one-option.php:7
+#: elementor-options/footer-subscribe-one-option.php:6
+#: elementor-options/footer-top-one-option.php:5
+#: elementor-options/footer-top-two-option.php:5
+#: elementor-options/funfact-four-option.php:7
+#: elementor-options/funfact-one-option.php:7
+#: elementor-options/funfact-three-option.php:7
+#: elementor-options/funfact-two-option.php:7
+#: elementor-options/gallery-one-option.php:6
+#: elementor-options/header-option.php:144
+#: elementor-options/icon-box-one-option.php:6
+#: elementor-options/icon-box-two-option.php:6
+#: elementor-options/image-box-one-option.php:7
+#: elementor-options/image-box-two-option.php:7
+#: elementor-options/pagination-one-option.php:6
+#: elementor-options/portfolio-eight-option.php:6
+#: elementor-options/portfolio-seven-option.php:6
+#: elementor-options/portfolio-six-option.php:6
+#: elementor-options/portfolio-two-option.php:6
+#: elementor-options/process-one-option.php:6
+#: elementor-options/process-two-option.php:6
+#: elementor-options/progress-bar-one-option.php:7
+#: elementor-options/service-details-one-option.php:7
+#: elementor-options/service-five-option.php:6
+#: elementor-options/service-four-option.php:6
+#: elementor-options/service-one-option.php:6
+#: elementor-options/service-seven-option.php:6
+#: elementor-options/service-six-option.php:6
+#: elementor-options/service-three-option.php:6
+#: elementor-options/service-two-option.php:6
+#: elementor-options/shop-option-two.php:5 elementor-options/shop-option.php:5
+#: elementor-options/sidebar-call-action-option.php:6
+#: elementor-options/sidebar-discount-option.php:6
+#: elementor-options/subscribe-one-option.php:6
+#: elementor-options/subscribe-three-option.php:6
+#: elementor-options/subscribe-two-option.php:6
+#: elementor-options/tab-one-option.php:7
+#: elementor-options/team-five-option.php:6
+#: elementor-options/team-four-option.php:6
+#: elementor-options/team-one-option.php:6
+#: elementor-options/team-three-option.php:6
+#: elementor-options/team-two-option.php:6
+#: elementor-options/testimonial-five-option.php:6
+#: elementor-options/testimonial-four-option.php:6
+#: elementor-options/testimonial-one-option.php:6
+#: elementor-options/testimonial-six-option.php:6
+#: elementor-options/testimonial-three-option.php:6
+#: elementor-options/testimonial-two-option.php:6
+#: elementor-options/video-one-option.php:6
+#: elementor-options/video-three-option.php:7
+#: elementor-options/video-two-option.php:7
+#: elementor-options/woo-option.php:53 includes/Widgets/HomeShowCase.php:34
+#: includes/Widgets/Login.php:168 includes/Widgets/Register.php:56
+#: includes/Widgets/Register.php:118 includes/Widgets/Shape.php:57
+#: includes/Widgets/SidebarCaseInfo.php:57
+#: includes/Widgets/SidebarCaseInfo.php:78
+#: includes/Widgets/SidebarDownload.php:57
+#: includes/Widgets/SidebarNavmenu.php:58 includes/Widgets/Sponsors.php:59
+msgid "Content"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:18
+#: elementor-options/about-eleven-option.php:19
+#: elementor-options/about-five-option.php:18
+#: elementor-options/about-four-option.php:18
+#: elementor-options/about-fourteen-option.php:19
+#: elementor-options/about-nine-option.php:18
+#: elementor-options/about-one-option.php:19
+#: elementor-options/about-seven-option.php:18
+#: elementor-options/about-six-option.php:18
+#: elementor-options/about-ten-option.php:18
+#: elementor-options/about-thirteen-option.php:19
+#: elementor-options/about-three-option.php:20
+#: elementor-options/about-twelve-option.php:19
+#: elementor-options/about-two-option.php:19
+#: elementor-options/benefit-one-option.php:18
+#: elementor-options/blog-option.php:17
+#: elementor-options/certificate-one-option.php:18
+#: elementor-options/concept-one-option.php:18
+#: elementor-options/concept-two-option.php:18
+#: elementor-options/contact-form-five-option.php:17
+#: elementor-options/contact-form-four-option.php:26
+#: elementor-options/contact-form-one-option.php:17
+#: elementor-options/contact-form-three-option.php:17
+#: elementor-options/contact-form-two-option.php:17
+#: elementor-options/counter-two-option.php:18
+#: elementor-options/document-one-option.php:18
+#: elementor-options/document-two-option.php:18
+#: elementor-options/faq-one-option.php:18
+#: elementor-options/features-two-option.php:19
+#: elementor-options/funfact-two-option.php:18
+#: elementor-options/heading-one-option.php:17
+#: elementor-options/history-one-option.php:29
+#: elementor-options/history-two-option.php:29
+#: elementor-options/image-box-one-option.php:27
+#: elementor-options/opening-one-option.php:17
+#: elementor-options/portfolio-eight-option.php:17
+#: elementor-options/portfolio-one-option.php:17
+#: elementor-options/portfolio-three-option.php:18
+#: elementor-options/portfolio-two-option.php:17
+#: elementor-options/pricing-one-option.php:18
+#: elementor-options/pricing-two-option.php:18
+#: elementor-options/search-box-option.php:17
+#: elementor-options/service-details-one-option.php:24
+#: elementor-options/service-one-option.php:17
+#: elementor-options/service-seven-option.php:17
+#: elementor-options/service-three-option.php:17
+#: elementor-options/service-two-option.php:18
+#: elementor-options/team-five-option.php:17
+#: elementor-options/team-one-option.php:17
+#: elementor-options/team-two-option.php:17
+#: elementor-options/testimonial-five-option.php:25
+#: elementor-options/testimonial-four-option.php:18
+#: elementor-options/testimonial-one-option.php:17
+#: elementor-options/testimonial-six-option.php:25
+#: elementor-options/testimonial-three-option.php:18
+#: elementor-options/testimonial-two-option.php:18
+#: elementor-options/video-three-option.php:19
+#: elementor-options/video-two-option.php:19
+#: elementor-options/woo-option.php:17 elementor-options/woo-option.php:29
+#: includes/Widgets/Sponsors.php:67
+msgid "Section Title"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:20
+#: elementor-options/about-eight-option.php:70
+#: elementor-options/about-eleven-option.php:21
+#: elementor-options/about-eleven-option.php:67
+#: elementor-options/about-five-option.php:20
+#: elementor-options/about-five-option.php:57
+#: elementor-options/about-four-option.php:20
+#: elementor-options/about-four-option.php:97
+#: elementor-options/about-fourteen-option.php:21
+#: elementor-options/about-nine-option.php:20
+#: elementor-options/about-nine-option.php:48
+#: elementor-options/about-one-option.php:21
+#: elementor-options/about-one-option.php:57
+#: elementor-options/about-one-option.php:94
+#: elementor-options/about-seven-option.php:20
+#: elementor-options/about-seven-option.php:70
+#: elementor-options/about-six-option.php:20
+#: elementor-options/about-six-option.php:57
+#: elementor-options/about-six-option.php:94
+#: elementor-options/about-ten-option.php:20
+#: elementor-options/about-ten-option.php:58
+#: elementor-options/about-ten-option.php:108
+#: elementor-options/about-thirteen-option.php:21
+#: elementor-options/about-three-option.php:22
+#: elementor-options/about-twelve-option.php:21
+#: elementor-options/about-twelve-option.php:64
+#: elementor-options/about-two-option.php:21
+#: elementor-options/about-two-option.php:102
+#: elementor-options/award-one-option.php:23
+#: elementor-options/benefit-one-option.php:20
+#: elementor-options/benefit-one-option.php:55
+#: elementor-options/blog-option.php:20
+#: elementor-options/certificate-one-option.php:20
+#: elementor-options/concept-one-option.php:20
+#: elementor-options/concept-one-option.php:32
+#: elementor-options/concept-one-option.php:58
+#: elementor-options/concept-one-option.php:71
+#: elementor-options/concept-two-option.php:20
+#: elementor-options/concept-two-option.php:32
+#: elementor-options/concept-two-option.php:58
+#: elementor-options/concept-two-option.php:71
+#: elementor-options/contact-form-five-option.php:19
+#: elementor-options/contact-form-four-option.php:28
+#: elementor-options/contact-form-one-option.php:19
+#: elementor-options/contact-form-three-option.php:19
+#: elementor-options/contact-form-two-option.php:19
+#: elementor-options/contact-form-two-option.php:74
+#: elementor-options/counter-one-option.php:23
+#: elementor-options/counter-two-option.php:20
+#: elementor-options/counter-two-option.php:66
+#: elementor-options/document-one-option.php:21
+#: elementor-options/document-one-option.php:34
+#: elementor-options/document-two-option.php:21
+#: elementor-options/document-two-option.php:34
+#: elementor-options/error-page-option.php:21
+#: elementor-options/faq-one-option.php:20
+#: elementor-options/features-one-option.php:22
+#: elementor-options/features-two-option.php:21
+#: elementor-options/features-two-option.php:33
+#: elementor-options/features-two-option.php:91
+#: elementor-options/funfact-four-option.php:24
+#: elementor-options/funfact-one-option.php:74
+#: elementor-options/funfact-one-option.php:180
+#: elementor-options/funfact-three-option.php:24
+#: elementor-options/funfact-two-option.php:20
+#: elementor-options/funfact-two-option.php:89
+#: elementor-options/gallery-five-option.php:77
+#: elementor-options/history-one-option.php:32
+#: elementor-options/history-two-option.php:32
+#: elementor-options/icon-box-one-option.php:19
+#: elementor-options/image-box-one-option.php:29
+#: elementor-options/image-box-one-option.php:54
+#: elementor-options/image-box-two-option.php:46
+#: elementor-options/portfolio-eight-option.php:19
+#: elementor-options/portfolio-one-option.php:20
+#: elementor-options/portfolio-three-option.php:21
+#: elementor-options/portfolio-two-option.php:20
+#: elementor-options/pricing-one-option.php:21
+#: elementor-options/pricing-two-option.php:21
+#: elementor-options/process-one-option.php:47
+#: elementor-options/process-two-option.php:47
+#: elementor-options/search-box-option.php:20
+#: elementor-options/service-details-one-option.php:27
+#: elementor-options/service-details-one-option.php:42
+#: elementor-options/service-five-option.php:22
+#: elementor-options/service-four-option.php:22
+#: elementor-options/service-one-option.php:19
+#: elementor-options/service-one-option.php:56
+#: elementor-options/service-seven-option.php:19
+#: elementor-options/service-seven-option.php:46
+#: elementor-options/service-six-option.php:22
+#: elementor-options/service-three-option.php:44
+#: elementor-options/service-two-option.php:120
+#: elementor-options/tab-one-option.php:24
+#: elementor-options/team-five-option.php:19
+#: elementor-options/team-one-option.php:19
+#: elementor-options/team-two-option.php:19
+#: elementor-options/testimonial-four-option.php:20
+#: elementor-options/testimonial-one-option.php:19
+#: elementor-options/testimonial-two-option.php:20
+#: elementor-options/video-one-option.php:19
+#: elementor-options/video-three-option.php:21
+#: elementor-options/video-three-option.php:98
+#: elementor-options/video-two-option.php:21
+#: elementor-options/woo-option.php:19 includes/Widgets/Sponsors.php:69
+msgid "Add title"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:21
+#: elementor-options/about-eight-option.php:71
+#: elementor-options/about-eleven-option.php:22
+#: elementor-options/about-eleven-option.php:68
+#: elementor-options/about-five-option.php:21
+#: elementor-options/about-five-option.php:58
+#: elementor-options/about-four-option.php:21
+#: elementor-options/about-four-option.php:98
+#: elementor-options/about-fourteen-option.php:22
+#: elementor-options/about-fourteen-option.php:91
+#: elementor-options/about-nine-option.php:21
+#: elementor-options/about-nine-option.php:73
+#: elementor-options/about-nine-option.php:97
+#: elementor-options/about-one-option.php:22
+#: elementor-options/about-one-option.php:58
+#: elementor-options/about-one-option.php:95
+#: elementor-options/about-seven-option.php:21
+#: elementor-options/about-seven-option.php:71
+#: elementor-options/about-six-option.php:21
+#: elementor-options/about-six-option.php:58
+#: elementor-options/about-six-option.php:95
+#: elementor-options/about-ten-option.php:21
+#: elementor-options/about-ten-option.php:59
+#: elementor-options/about-ten-option.php:109
+#: elementor-options/about-ten-option.php:191
+#: elementor-options/about-thirteen-option.php:22
+#: elementor-options/about-three-option.php:23
+#: elementor-options/about-twelve-option.php:22
+#: elementor-options/about-twelve-option.php:65
+#: elementor-options/about-two-option.php:22
+#: elementor-options/about-two-option.php:103
+#: elementor-options/banner-one-option.php:20
+#: elementor-options/banner-three-option.php:20
+#: elementor-options/banner-two-option.php:20
+#: elementor-options/benefit-one-option.php:21
+#: elementor-options/benefit-one-option.php:56
+#: elementor-options/blog-option.php:21
+#: elementor-options/call-to-action-four-option.php:21
+#: elementor-options/call-to-action-one-option.php:21
+#: elementor-options/call-to-action-three-option.php:21
+#: elementor-options/call-to-action-two-option.php:21
+#: elementor-options/certificate-one-option.php:21
+#: elementor-options/concept-one-option.php:21
+#: elementor-options/concept-one-option.php:33
+#: elementor-options/concept-two-option.php:21
+#: elementor-options/concept-two-option.php:33
+#: elementor-options/contact-form-five-option.php:20
+#: elementor-options/contact-form-four-option.php:29
+#: elementor-options/contact-form-one-option.php:20
+#: elementor-options/contact-form-three-option.php:20
+#: elementor-options/contact-form-two-option.php:20
+#: elementor-options/counter-two-option.php:21
+#: elementor-options/error-page-option.php:22
+#: elementor-options/faq-one-option.php:21
+#: elementor-options/features-one-option.php:23
+#: elementor-options/features-two-option.php:22
+#: elementor-options/features-two-option.php:34
+#: elementor-options/features-two-option.php:92
+#: elementor-options/funfact-one-option.php:22
+#: elementor-options/funfact-one-option.php:181
+#: elementor-options/funfact-two-option.php:21
+#: elementor-options/gallery-five-option.php:78
+#: elementor-options/history-one-option.php:33
+#: elementor-options/history-one-option.php:61
+#: elementor-options/history-one-option.php:62
+#: elementor-options/history-two-option.php:33
+#: elementor-options/icon-box-one-option.php:20
+#: elementor-options/image-box-one-option.php:30
+#: elementor-options/image-box-one-option.php:55
+#: elementor-options/image-box-two-option.php:47
+#: elementor-options/main-slider-one-option.php:22
+#: elementor-options/portfolio-eight-option.php:20
+#: elementor-options/portfolio-eight-option.php:47
+#: elementor-options/portfolio-eight-option.php:48
+#: elementor-options/portfolio-five-option.php:23
+#: elementor-options/portfolio-five-option.php:24
+#: elementor-options/portfolio-four-option.php:22
+#: elementor-options/portfolio-four-option.php:23
+#: elementor-options/portfolio-one-option.php:21
+#: elementor-options/portfolio-one-option.php:48
+#: elementor-options/portfolio-one-option.php:49
+#: elementor-options/portfolio-seven-option.php:22
+#: elementor-options/portfolio-seven-option.php:23
+#: elementor-options/portfolio-six-option.php:22
+#: elementor-options/portfolio-six-option.php:23
+#: elementor-options/portfolio-three-option.php:22
+#: elementor-options/portfolio-three-option.php:50
+#: elementor-options/portfolio-three-option.php:51
+#: elementor-options/portfolio-two-option.php:21
+#: elementor-options/portfolio-two-option.php:96
+#: elementor-options/portfolio-two-option.php:97
+#: elementor-options/pricing-one-option.php:22
+#: elementor-options/pricing-two-option.php:22
+#: elementor-options/process-one-option.php:21
+#: elementor-options/process-one-option.php:48
+#: elementor-options/process-two-option.php:21
+#: elementor-options/process-two-option.php:48
+#: elementor-options/search-box-option.php:21
+#: elementor-options/service-details-one-option.php:28
+#: elementor-options/service-details-one-option.php:43
+#: elementor-options/service-five-option.php:23
+#: elementor-options/service-four-option.php:23
+#: elementor-options/service-one-option.php:20
+#: elementor-options/service-one-option.php:57
+#: elementor-options/service-seven-option.php:20
+#: elementor-options/service-seven-option.php:47
+#: elementor-options/service-six-option.php:23
+#: elementor-options/service-three-option.php:45
+#: elementor-options/service-two-option.php:121
+#: elementor-options/sidebar-call-action-option.php:19
+#: elementor-options/sidebar-call-action-two-option.php:20
+#: elementor-options/sidebar-call-action-two-option.php:88
+#: elementor-options/sidebar-discount-option.php:19
+#: elementor-options/subscribe-one-option.php:19
+#: elementor-options/subscribe-three-option.php:19
+#: elementor-options/subscribe-two-option.php:19
+#: elementor-options/team-five-option.php:20
+#: elementor-options/team-one-option.php:20
+#: elementor-options/team-two-option.php:20
+#: elementor-options/testimonial-four-option.php:21
+#: elementor-options/testimonial-four-option.php:70
+#: elementor-options/testimonial-one-option.php:20
+#: elementor-options/testimonial-one-option.php:68
+#: elementor-options/testimonial-two-option.php:21
+#: elementor-options/testimonial-two-option.php:104
+#: elementor-options/video-one-option.php:20
+#: elementor-options/video-three-option.php:22
+#: elementor-options/video-two-option.php:22
+#: elementor-options/woo-option.php:20 includes/Widgets/Sponsors.php:70
+msgid "Default Title"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:30
+#: elementor-options/about-eleven-option.php:31
+#: elementor-options/about-five-option.php:30
+#: elementor-options/about-four-option.php:31
+#: elementor-options/about-fourteen-option.php:31
+#: elementor-options/about-nine-option.php:30
+#: elementor-options/about-one-option.php:31
+#: elementor-options/about-seven-option.php:30
+#: elementor-options/about-six-option.php:30
+#: elementor-options/about-ten-option.php:30
+#: elementor-options/about-thirteen-option.php:31
+#: elementor-options/about-three-option.php:32
+#: elementor-options/about-twelve-option.php:31
+#: elementor-options/about-two-option.php:31
+#: elementor-options/blog-option.php:31
+#: elementor-options/concept-one-option.php:30
+#: elementor-options/concept-two-option.php:30
+#: elementor-options/contact-form-five-option.php:29
+#: elementor-options/contact-form-four-option.php:38
+#: elementor-options/contact-form-one-option.php:29
+#: elementor-options/contact-form-three-option.php:29
+#: elementor-options/contact-form-two-option.php:30
+#: elementor-options/counter-two-option.php:30
+#: elementor-options/faq-one-option.php:30
+#: elementor-options/funfact-two-option.php:30
+#: elementor-options/heading-one-option.php:30
+#: elementor-options/history-one-option.php:42
+#: elementor-options/history-two-option.php:42
+#: elementor-options/image-box-one-option.php:39
+#: elementor-options/portfolio-eight-option.php:29
+#: elementor-options/portfolio-one-option.php:30
+#: elementor-options/portfolio-three-option.php:31
+#: elementor-options/portfolio-two-option.php:30
+#: elementor-options/pricing-one-option.php:31
+#: elementor-options/pricing-two-option.php:31
+#: elementor-options/service-one-option.php:29
+#: elementor-options/service-seven-option.php:29
+#: elementor-options/service-three-option.php:28
+#: elementor-options/service-two-option.php:29
+#: elementor-options/team-five-option.php:29
+#: elementor-options/team-one-option.php:29
+#: elementor-options/team-two-option.php:29
+#: elementor-options/testimonial-five-option.php:36
+#: elementor-options/testimonial-four-option.php:31
+#: elementor-options/testimonial-one-option.php:29
+#: elementor-options/testimonial-six-option.php:36
+#: elementor-options/testimonial-three-option.php:29
+#: elementor-options/testimonial-two-option.php:30
+#: elementor-options/video-three-option.php:31
+#: elementor-options/woo-option.php:38
+msgid "Section Sub Title"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:32
+#: elementor-options/about-eleven-option.php:33
+#: elementor-options/about-five-option.php:32
+#: elementor-options/about-four-option.php:33
+#: elementor-options/about-fourteen-option.php:33
+#: elementor-options/about-nine-option.php:32
+#: elementor-options/about-one-option.php:33
+#: elementor-options/about-seven-option.php:32
+#: elementor-options/about-six-option.php:32
+#: elementor-options/about-six-option.php:44
+#: elementor-options/about-ten-option.php:32
+#: elementor-options/about-thirteen-option.php:33
+#: elementor-options/about-three-option.php:34
+#: elementor-options/about-twelve-option.php:33
+#: elementor-options/about-two-option.php:33
+#: elementor-options/blog-option.php:34
+#: elementor-options/contact-form-five-option.php:31
+#: elementor-options/contact-form-four-option.php:40
+#: elementor-options/contact-form-one-option.php:31
+#: elementor-options/contact-form-three-option.php:31
+#: elementor-options/contact-form-two-option.php:32
+#: elementor-options/counter-two-option.php:32
+#: elementor-options/error-page-option.php:35
+#: elementor-options/faq-one-option.php:32
+#: elementor-options/funfact-two-option.php:32
+#: elementor-options/history-one-option.php:45
+#: elementor-options/history-two-option.php:45
+#: elementor-options/image-box-one-option.php:41
+#: elementor-options/portfolio-eight-option.php:31
+#: elementor-options/portfolio-one-option.php:33
+#: elementor-options/portfolio-three-option.php:34
+#: elementor-options/portfolio-two-option.php:33
+#: elementor-options/pricing-one-option.php:34
+#: elementor-options/pricing-two-option.php:34
+#: elementor-options/service-one-option.php:31
+#: elementor-options/service-one-option.php:43
+#: elementor-options/service-seven-option.php:31
+#: elementor-options/team-five-option.php:31
+#: elementor-options/team-one-option.php:31
+#: elementor-options/team-two-option.php:31
+#: elementor-options/testimonial-four-option.php:33
+#: elementor-options/testimonial-one-option.php:31
+#: elementor-options/testimonial-two-option.php:32
+#: elementor-options/testimonial-two-option.php:44
+#: elementor-options/video-three-option.php:33
+#: elementor-options/woo-option.php:40
+msgid "Add sub title"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:33
+#: elementor-options/about-eleven-option.php:34
+#: elementor-options/about-five-option.php:33
+#: elementor-options/about-four-option.php:34
+#: elementor-options/about-fourteen-option.php:34
+#: elementor-options/about-nine-option.php:33
+#: elementor-options/about-one-option.php:34
+#: elementor-options/about-seven-option.php:33
+#: elementor-options/about-six-option.php:33
+#: elementor-options/about-six-option.php:45
+#: elementor-options/about-ten-option.php:33
+#: elementor-options/about-thirteen-option.php:34
+#: elementor-options/about-three-option.php:35
+#: elementor-options/about-twelve-option.php:34
+#: elementor-options/about-two-option.php:34
+#: elementor-options/banner-one-option.php:32
+#: elementor-options/banner-three-option.php:32
+#: elementor-options/banner-two-option.php:32
+#: elementor-options/blog-option.php:35
+#: elementor-options/contact-form-five-option.php:32
+#: elementor-options/contact-form-four-option.php:41
+#: elementor-options/contact-form-one-option.php:32
+#: elementor-options/contact-form-three-option.php:32
+#: elementor-options/contact-form-two-option.php:33
+#: elementor-options/counter-two-option.php:33
+#: elementor-options/faq-one-option.php:33
+#: elementor-options/funfact-two-option.php:33
+#: elementor-options/history-one-option.php:46
+#: elementor-options/history-two-option.php:46
+#: elementor-options/image-box-one-option.php:42
+#: elementor-options/main-slider-one-option.php:34
+#: elementor-options/portfolio-eight-option.php:32
+#: elementor-options/portfolio-one-option.php:34
+#: elementor-options/portfolio-three-option.php:35
+#: elementor-options/portfolio-two-option.php:34
+#: elementor-options/pricing-one-option.php:35
+#: elementor-options/pricing-two-option.php:35
+#: elementor-options/service-one-option.php:32
+#: elementor-options/service-one-option.php:44
+#: elementor-options/service-seven-option.php:32
+#: elementor-options/subscribe-two-option.php:29
+#: elementor-options/team-five-option.php:32
+#: elementor-options/team-five-option.php:44
+#: elementor-options/team-one-option.php:32
+#: elementor-options/team-two-option.php:32
+#: elementor-options/testimonial-four-option.php:34
+#: elementor-options/testimonial-one-option.php:32
+#: elementor-options/testimonial-two-option.php:33
+#: elementor-options/testimonial-two-option.php:45
+#: elementor-options/video-three-option.php:34
+#: elementor-options/woo-option.php:41
+msgid "Default Sub Title"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:43
+#: elementor-options/about-eleven-option.php:77
+#: elementor-options/about-seven-option.php:43
+#: elementor-options/about-two-option.php:112
+#: elementor-options/benefit-one-option.php:30
+#: elementor-options/footer-contact-one-option.php:30
+#: elementor-options/service-one-option.php:41
+msgid "Summary Text"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:45
+#: elementor-options/about-eleven-option.php:79
+#: elementor-options/about-seven-option.php:45
+#: elementor-options/about-two-option.php:114
+#: elementor-options/benefit-one-option.php:32
+msgid "Add Summary Text"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:46
+#: elementor-options/about-five-option.php:46
+#: elementor-options/about-one-option.php:46
+#: elementor-options/about-seven-option.php:46
+#: elementor-options/about-three-option.php:48
+#: elementor-options/about-two-option.php:47
+#: elementor-options/features-two-option.php:47
+#: elementor-options/video-three-option.php:47
+msgid "Default Summary Text"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:54
+#: elementor-options/about-seven-option.php:54
+#: elementor-options/benefit-one-option.php:40
+#: elementor-options/team-five-option.php:51
+msgid "Highlighted Text"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:56
+#: elementor-options/about-seven-option.php:56
+#: elementor-options/benefit-one-option.php:42
+msgid "Add Highlighted Text"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:57
+#: elementor-options/about-seven-option.php:57
+msgid "Default Highlighted Text"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:67
+#: elementor-options/about-eleven-option.php:65
+#: elementor-options/about-five-option.php:55
+#: elementor-options/about-four-option.php:94
+#: elementor-options/about-fourteen-option.php:88
+#: elementor-options/about-nine-option.php:45
+#: elementor-options/about-one-option.php:55
+#: elementor-options/about-one-option.php:92
+#: elementor-options/about-seven-option.php:67
+#: elementor-options/about-six-option.php:55
+#: elementor-options/about-six-option.php:92
+#: elementor-options/about-ten-option.php:55
+#: elementor-options/about-ten-option.php:105
+#: elementor-options/about-twelve-option.php:62
+#: elementor-options/about-two-option.php:100
+#: elementor-options/award-one-option.php:21
+#: elementor-options/banner-one-option.php:17
+#: elementor-options/banner-three-option.php:17
+#: elementor-options/banner-two-option.php:17
+#: elementor-options/benefit-one-option.php:53
+#: elementor-options/call-to-action-four-option.php:17
+#: elementor-options/call-to-action-one-option.php:17
+#: elementor-options/call-to-action-three-option.php:17
+#: elementor-options/call-to-action-two-option.php:17
+#: elementor-options/concept-one-option.php:55
+#: elementor-options/concept-one-option.php:68
+#: elementor-options/concept-two-option.php:55
+#: elementor-options/concept-two-option.php:68
+#: elementor-options/contact-form-two-option.php:72
+#: elementor-options/contact-info-one-option.php:14
+#: elementor-options/contact-info-one-option.php:55
+#: elementor-options/counter-one-option.php:20
+#: elementor-options/counter-two-option.php:63
+#: elementor-options/document-one-option.php:31
+#: elementor-options/document-two-option.php:31
+#: elementor-options/features-one-option.php:20
+#: elementor-options/features-two-option.php:31
+#: elementor-options/features-two-option.php:89
+#: elementor-options/funfact-four-option.php:21
+#: elementor-options/funfact-one-option.php:19
+#: elementor-options/funfact-one-option.php:71
+#: elementor-options/funfact-three-option.php:21
+#: elementor-options/funfact-two-option.php:86
+#: elementor-options/gallery-five-option.php:74
+#: elementor-options/header-option.php:124
+#: elementor-options/history-one-option.php:58
+#: elementor-options/icon-box-one-option.php:17
+#: elementor-options/icon-box-one-option.php:32
+#: elementor-options/icon-box-two-option.php:20
+#: elementor-options/image-box-one-option.php:51
+#: elementor-options/image-box-two-option.php:43
+#: elementor-options/main-slider-one-option.php:19
+#: elementor-options/opening-one-option.php:43
+#: elementor-options/portfolio-eight-option.php:44
+#: elementor-options/portfolio-five-option.php:20
+#: elementor-options/portfolio-four-option.php:19
+#: elementor-options/portfolio-one-option.php:45
+#: elementor-options/portfolio-seven-option.php:19
+#: elementor-options/portfolio-six-option.php:19
+#: elementor-options/portfolio-three-option.php:47
+#: elementor-options/portfolio-two-option.php:93
+#: elementor-options/process-one-option.php:18
+#: elementor-options/process-one-option.php:44
+#: elementor-options/process-two-option.php:18
+#: elementor-options/process-two-option.php:44
+#: elementor-options/progress-bar-one-option.php:21
+#: elementor-options/service-details-one-option.php:39
+#: elementor-options/service-five-option.php:19
+#: elementor-options/service-four-option.php:19
+#: elementor-options/service-one-option.php:53
+#: elementor-options/service-seven-option.php:43
+#: elementor-options/service-six-option.php:19
+#: elementor-options/service-three-option.php:41
+#: elementor-options/service-two-option.php:42
+#: elementor-options/service-two-option.php:117
+#: elementor-options/subscribe-one-option.php:17
+#: elementor-options/subscribe-three-option.php:17
+#: elementor-options/subscribe-two-option.php:17
+#: elementor-options/tab-one-option.php:21
+#: elementor-options/team-five-option.php:87
+#: elementor-options/testimonial-four-option.php:68
+#: elementor-options/testimonial-one-option.php:66
+#: elementor-options/testimonial-two-option.php:102
+#: elementor-options/video-one-option.php:17
+#: elementor-options/video-three-option.php:95
+#: includes/SidebarWidget/RecentPost.php:81 includes/Widgets/Login.php:90
+#: includes/Widgets/Login.php:178 includes/Widgets/Register.php:66
+#: includes/Widgets/Register.php:128 includes/Widgets/SidebarCaseInfo.php:68
+#: includes/Widgets/SidebarDownload.php:65
+#: includes/Widgets/SidebarNavmenu.php:80
+msgid "Title"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:79
+#: elementor-options/about-five-option.php:43
+#: elementor-options/about-four-option.php:43
+#: elementor-options/about-fourteen-option.php:43
+#: elementor-options/about-six-option.php:42
+#: elementor-options/about-ten-option.php:42
+#: elementor-options/about-thirteen-option.php:43
+#: elementor-options/about-thirteen-option.php:73
+#: elementor-options/about-three-option.php:45
+#: elementor-options/about-twelve-option.php:43
+#: elementor-options/about-two-option.php:44
+#: elementor-options/award-one-option.php:45
+#: elementor-options/contact-form-two-option.php:42
+#: elementor-options/features-one-option.php:49
+#: elementor-options/features-two-option.php:44
+#: elementor-options/history-one-option.php:71
+#: elementor-options/history-two-option.php:93
+#: elementor-options/history-two-option.php:139
+#: elementor-options/process-one-option.php:57
+#: elementor-options/process-two-option.php:57
+#: elementor-options/service-five-option.php:48
+#: elementor-options/service-four-option.php:48
+#: elementor-options/service-one-option.php:82
+#: elementor-options/service-seven-option.php:72
+#: elementor-options/service-six-option.php:48
+#: elementor-options/service-three-option.php:70
+#: elementor-options/tab-one-option.php:34
+#: elementor-options/team-five-option.php:41
+#: elementor-options/testimonial-two-option.php:42
+#: elementor-options/video-three-option.php:44
+msgid "Summary"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:82
+#: elementor-options/about-four-option.php:45
+#: elementor-options/about-nine-option.php:108
+#: elementor-options/about-ten-option.php:44
+#: elementor-options/about-thirteen-option.php:75
+#: elementor-options/about-twelve-option.php:45
+#: elementor-options/award-one-option.php:48
+#: elementor-options/contact-form-two-option.php:44
+#: elementor-options/features-one-option.php:51
+#: elementor-options/process-one-option.php:60
+#: elementor-options/process-two-option.php:60
+#: elementor-options/service-five-option.php:51
+#: elementor-options/service-four-option.php:51
+#: elementor-options/service-one-option.php:85
+#: elementor-options/service-seven-option.php:75
+#: elementor-options/service-six-option.php:51
+#: elementor-options/service-three-option.php:73
+#: elementor-options/sidebar-discount-option.php:40
+#: elementor-options/tab-one-option.php:37
+#: elementor-options/team-five-option.php:43
+msgid "Add Summary"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:83
+#: elementor-options/about-four-option.php:46
+#: elementor-options/about-three-option.php:181
+#: elementor-options/about-three-option.php:231
+#: elementor-options/award-one-option.php:49
+#: elementor-options/concept-one-option.php:45
+#: elementor-options/concept-two-option.php:45
+#: elementor-options/features-one-option.php:52
+#: elementor-options/history-one-option.php:74
+#: elementor-options/history-one-option.php:75
+#: elementor-options/history-two-option.php:96
+#: elementor-options/history-two-option.php:97
+#: elementor-options/sidebar-discount-option.php:42
+msgid "Default Summary"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:92
+#: elementor-options/about-five-option.php:93
+#: elementor-options/about-four-option.php:107
+#: elementor-options/about-one-option.php:67
+#: elementor-options/about-one-option.php:103
+#: elementor-options/about-seven-option.php:80
+#: elementor-options/about-six-option.php:67
+#: elementor-options/about-six-option.php:103
+#: elementor-options/about-ten-option.php:117
+#: elementor-options/about-twelve-option.php:85
+#: elementor-options/award-one-option.php:56
+#: elementor-options/benefit-one-option.php:64
+#: elementor-options/blog-option.php:121
+#: elementor-options/contact-form-two-option.php:95
+#: elementor-options/contact-info-one-option.php:34
+#: elementor-options/contact-info-one-option.php:75
+#: elementor-options/counter-one-option.php:42
+#: elementor-options/counter-two-option.php:85
+#: elementor-options/features-two-option.php:100
+#: elementor-options/footer-contact-one-option.php:52
+#: elementor-options/funfact-two-option.php:128
+#: elementor-options/gallery-five-option.php:30
+#: elementor-options/gallery-four-option.php:81
+#: elementor-options/header-option.php:84
+#: elementor-options/header-option.php:154
+#: elementor-options/icon-box-one-option.php:45
+#: elementor-options/icon-box-two-option.php:32
+#: elementor-options/opening-one-option.php:29
+#: elementor-options/service-five-option.php:59
+#: elementor-options/service-four-option.php:59
+#: elementor-options/service-one-option.php:93
+#: elementor-options/service-seven-option.php:83
+#: elementor-options/service-six-option.php:59
+#: elementor-options/service-three-option.php:81
+#: elementor-options/service-two-option.php:68
+#: elementor-options/service-two-option.php:130
+#: elementor-options/sidebar-call-action-two-option.php:50
+#: elementor-options/sidebar-call-action-two-option.php:128
+#: includes/Widgets/SidebarDownload.php:103
+msgid "Icon"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:104
+#: elementor-options/about-five-option.php:105
+#: elementor-options/about-nine-option.php:118
+#: elementor-options/about-one-option.php:79
+#: elementor-options/about-six-option.php:79
+#: elementor-options/about-ten-option.php:91
+msgid "Features Lists"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:115
+#: elementor-options/about-eleven-option.php:100
+#: elementor-options/about-four-option.php:131
+#: elementor-options/about-fourteen-option.php:53
+#: elementor-options/about-one-option.php:126
+#: elementor-options/about-seven-option.php:103
+#: elementor-options/about-six-option.php:126
+#: elementor-options/about-ten-option.php:140
+#: elementor-options/about-two-option.php:54
+#: elementor-options/banner-one-option.php:42
+#: elementor-options/banner-three-option.php:42
+#: elementor-options/banner-two-option.php:42
+#: elementor-options/call-to-action-four-option.php:42
+#: elementor-options/call-to-action-four-option.php:44
+#: elementor-options/call-to-action-one-option.php:31
+#: elementor-options/call-to-action-three-option.php:31
+#: elementor-options/call-to-action-two-option.php:46
+#: elementor-options/call-to-action-two-option.php:49
+#: elementor-options/call-to-action-two-option.php:50
+#: elementor-options/error-page-option.php:54
+#: elementor-options/features-two-option.php:54
+#: elementor-options/footer-subscribe-one-option.php:49
+#: elementor-options/funfact-one-option.php:43
+#: elementor-options/funfact-two-option.php:51
+#: elementor-options/header-option.php:277
+#: elementor-options/pricing-one-option.php:94
+#: elementor-options/pricing-three-option.php:60
+#: elementor-options/pricing-two-option.php:113
+#: elementor-options/pricing-two-option.php:201
+#: elementor-options/sidebar-call-action-option.php:28
+#: elementor-options/sidebar-discount-option.php:49
+#: elementor-options/testimonial-two-option.php:52
+#: elementor-options/video-one-option.php:55
+#: elementor-options/video-three-option.php:55
+#: elementor-options/video-two-option.php:32
+msgid "Button Label"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:117
+#: elementor-options/about-eleven-option.php:102
+#: elementor-options/about-four-option.php:133
+#: elementor-options/about-fourteen-option.php:55
+#: elementor-options/about-one-option.php:128
+#: elementor-options/about-seven-option.php:105
+#: elementor-options/about-six-option.php:128
+#: elementor-options/about-ten-option.php:142
+#: elementor-options/about-two-option.php:56
+#: elementor-options/call-to-action-one-option.php:33
+#: elementor-options/call-to-action-three-option.php:33
+#: elementor-options/funfact-one-option.php:45
+#: elementor-options/funfact-two-option.php:53
+#: elementor-options/main-slider-one-option.php:46
+#: elementor-options/testimonial-two-option.php:54
+#: elementor-options/video-one-option.php:57
+#: elementor-options/video-two-option.php:34
+msgid "Discover More"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:125
+#: elementor-options/about-eleven-option.php:110
+#: elementor-options/about-four-option.php:141
+#: elementor-options/about-fourteen-option.php:63
+#: elementor-options/about-one-option.php:136
+#: elementor-options/about-seven-option.php:113
+#: elementor-options/about-six-option.php:136
+#: elementor-options/about-ten-option.php:150
+#: elementor-options/about-two-option.php:64
+#: elementor-options/banner-one-option.php:52
+#: elementor-options/banner-three-option.php:52
+#: elementor-options/banner-two-option.php:52
+#: elementor-options/call-to-action-four-option.php:52
+#: elementor-options/call-to-action-one-option.php:41
+#: elementor-options/call-to-action-three-option.php:41
+#: elementor-options/call-to-action-two-option.php:30
+#: elementor-options/error-page-option.php:64
+#: elementor-options/features-two-option.php:64
+#: elementor-options/funfact-one-option.php:53
+#: elementor-options/funfact-two-option.php:61
+#: elementor-options/header-option.php:288
+#: elementor-options/main-slider-one-option.php:80
+#: elementor-options/sidebar-call-action-option.php:38
+#: elementor-options/testimonial-two-option.php:62
+#: elementor-options/video-one-option.php:66
+#: elementor-options/video-three-option.php:66
+#: elementor-options/video-two-option.php:43
+msgid "Button Url"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:127
+#: elementor-options/about-eleven-option.php:112
+#: elementor-options/about-five-option.php:68
+#: elementor-options/about-four-option.php:143
+#: elementor-options/about-fourteen-option.php:65
+#: elementor-options/about-one-option.php:138
+#: elementor-options/about-seven-option.php:115
+#: elementor-options/about-six-option.php:138
+#: elementor-options/about-ten-option.php:152
+#: elementor-options/about-three-option.php:164
+#: elementor-options/about-three-option.php:214
+#: elementor-options/about-twelve-option.php:112
+#: elementor-options/about-two-option.php:66
+#: elementor-options/banner-one-option.php:54
+#: elementor-options/banner-three-option.php:54
+#: elementor-options/banner-two-option.php:54
+#: elementor-options/call-to-action-four-option.php:54
+#: elementor-options/call-to-action-one-option.php:43
+#: elementor-options/call-to-action-three-option.php:43
+#: elementor-options/call-to-action-two-option.php:32
+#: elementor-options/document-one-option.php:81
+#: elementor-options/document-two-option.php:81
+#: elementor-options/error-page-option.php:66
+#: elementor-options/features-one-option.php:35
+#: elementor-options/features-two-option.php:66
+#: elementor-options/footer-top-one-option.php:58
+#: elementor-options/footer-top-two-option.php:58
+#: elementor-options/funfact-one-option.php:55
+#: elementor-options/funfact-two-option.php:63
+#: elementor-options/header-option.php:136
+#: elementor-options/header-option.php:290
+#: elementor-options/header-option.php:364
+#: elementor-options/header-option.php:413
+#: elementor-options/header-option.php:506
+#: elementor-options/history-one-option.php:116
+#: elementor-options/image-box-two-option.php:30
+#: elementor-options/main-slider-one-option.php:56
+#: elementor-options/main-slider-one-option.php:82
+#: elementor-options/pagination-one-option.php:53
+#: elementor-options/pagination-one-option.php:104
+#: elementor-options/portfolio-eight-option.php:70
+#: elementor-options/portfolio-five-option.php:46
+#: elementor-options/portfolio-four-option.php:45
+#: elementor-options/portfolio-one-option.php:82
+#: elementor-options/portfolio-seven-option.php:45
+#: elementor-options/portfolio-six-option.php:45
+#: elementor-options/portfolio-three-option.php:73
+#: elementor-options/portfolio-two-option.php:142
+#: elementor-options/pricing-one-option.php:106
+#: elementor-options/pricing-three-option.php:72
+#: elementor-options/pricing-two-option.php:125
+#: elementor-options/pricing-two-option.php:213
+#: elementor-options/process-one-option.php:70
+#: elementor-options/service-details-one-option.php:63
+#: elementor-options/service-five-option.php:34
+#: elementor-options/service-four-option.php:34
+#: elementor-options/service-one-option.php:68
+#: elementor-options/service-seven-option.php:58
+#: elementor-options/service-six-option.php:34
+#: elementor-options/service-three-option.php:56
+#: elementor-options/service-two-option.php:55
+#: elementor-options/sidebar-call-action-option.php:40
+#: elementor-options/sidebar-discount-option.php:61
+#: elementor-options/team-five-option.php:144
+#: elementor-options/team-four-option.php:45
+#: elementor-options/team-one-option.php:69
+#: elementor-options/team-three-option.php:45
+#: elementor-options/team-two-option.php:69
+#: elementor-options/testimonial-two-option.php:64
+#: elementor-options/video-one-option.php:41
+#: elementor-options/video-one-option.php:68
+#: elementor-options/video-three-option.php:68
+#: elementor-options/video-three-option.php:84
+#: elementor-options/video-two-option.php:45
+#: elementor-options/video-two-option.php:61
+#: includes/Widgets/HomeShowCase.php:96 includes/Widgets/HomeShowCase.php:123
+#: includes/Widgets/Login.php:152 includes/Widgets/SidebarCaseInfo.php:115
+#: includes/Widgets/SidebarDownload.php:79
+#: includes/Widgets/SidebarNavmenu.php:92 post-templates/single-service.php:38
+msgid "#"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:144
+#: elementor-options/about-five-option.php:119
+#: elementor-options/about-four-option.php:160
+#: elementor-options/about-nine-option.php:132
+#: elementor-options/about-one-option.php:155
+#: elementor-options/about-seven-option.php:132
+#: elementor-options/about-six-option.php:154
+#: elementor-options/about-ten-option.php:201
+#: elementor-options/about-thirteen-option.php:150
+#: elementor-options/about-three-option.php:129
+#: elementor-options/about-twelve-option.php:133
+#: elementor-options/banner-one-option.php:79
+#: elementor-options/banner-three-option.php:71
+#: elementor-options/banner-two-option.php:71
+#: elementor-options/certificate-one-option.php:42
+#: elementor-options/counter-two-option.php:42
+#: elementor-options/video-three-option.php:131
+msgid "Images"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:155
+#: elementor-options/about-seven-option.php:143
+#: elementor-options/about-six-option.php:165
+#: elementor-options/about-thirteen-option.php:161
+#: elementor-options/banner-one-option.php:91
+#: elementor-options/banner-two-option.php:83
+#: elementor-options/testimonial-five-option.php:110
+#: elementor-options/video-three-option.php:142
+msgid "Image One"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:166
+#: elementor-options/about-seven-option.php:154
+#: elementor-options/about-six-option.php:176
+#: elementor-options/about-thirteen-option.php:170
+#: elementor-options/banner-one-option.php:102
+#: elementor-options/banner-two-option.php:92
+#: elementor-options/history-two-option.php:150
+#: elementor-options/testimonial-five-option.php:119
+#: elementor-options/video-three-option.php:153
+msgid "Image Two"
+msgstr ""
+
+#: elementor-options/about-eight-option.php:175
+#: elementor-options/banner-two-option.php:101
+msgid "Image Three"
+msgstr ""
+
+#: elementor-options/about-eleven-option.php:54
+#: elementor-options/about-thirteen-option.php:62
+#: elementor-options/about-two-option.php:89
+#: elementor-options/team-four-option.php:19
+#: elementor-options/team-one-option.php:43
+#: elementor-options/team-three-option.php:19
+#: elementor-options/team-two-option.php:43
+#: elementor-options/testimonial-five-option.php:59
+#: elementor-options/testimonial-four-option.php:46
+#: elementor-options/testimonial-one-option.php:44
+#: elementor-options/testimonial-six-option.php:49
+#: elementor-options/testimonial-three-option.php:43
+#: elementor-options/testimonial-two-option.php:80
+msgid "Name"
+msgstr ""
+
+#: elementor-options/about-eleven-option.php:56
+#: elementor-options/about-thirteen-option.php:64
+#: elementor-options/about-two-option.php:91
+msgid "Add Name"
+msgstr ""
+
+#: elementor-options/about-eleven-option.php:57
+#: elementor-options/about-thirteen-option.php:65
+#: elementor-options/about-two-option.php:92
+msgid "Transparency"
+msgstr ""
+
+#: elementor-options/about-eleven-option.php:80
+#: elementor-options/about-fourteen-option.php:46
+#: elementor-options/about-nine-option.php:158
+#: elementor-options/about-seven-option.php:165
+#: elementor-options/about-ten-option.php:45
+#: elementor-options/about-ten-option.php:227
+#: elementor-options/about-thirteen-option.php:46
+#: elementor-options/about-thirteen-option.php:76
+#: elementor-options/about-thirteen-option.php:101
+#: elementor-options/about-thirteen-option.php:126
+#: elementor-options/about-thirteen-option.php:181
+#: elementor-options/about-three-option.php:276
+#: elementor-options/about-twelve-option.php:46
+#: elementor-options/about-twelve-option.php:77
+#: elementor-options/about-two-option.php:115
+#: elementor-options/banner-one-option.php:113
+#: elementor-options/benefit-one-option.php:33
+#: elementor-options/benefit-one-option.php:43
+#: elementor-options/call-to-action-four-option.php:34
+#: elementor-options/contact-form-two-option.php:45
+#: elementor-options/counter-two-option.php:54
+#: elementor-options/footer-contact-one-option.php:32
+#: elementor-options/process-one-option.php:61
+#: elementor-options/process-two-option.php:61
+#: elementor-options/service-five-option.php:52
+#: elementor-options/service-four-option.php:52
+#: elementor-options/service-one-option.php:86
+#: elementor-options/service-seven-option.php:76
+#: elementor-options/service-six-option.php:52
+#: elementor-options/service-three-option.php:74
+#: elementor-options/tab-one-option.php:38
+#: elementor-options/team-five-option.php:54
+#: elementor-options/video-two-option.php:72
+msgid "Default Text"
+msgstr ""
+
+#: elementor-options/about-eleven-option.php:89
+#: elementor-options/history-one-option.php:82
+msgid "Check List"
+msgstr ""
+
+#: elementor-options/about-eleven-option.php:91
+msgid "Add Check List"
+msgstr ""
+
+#: elementor-options/about-eleven-option.php:92
+msgid ""
+"<li class=\"service-fore__item__list__item\">Many variations of passages of "
+"Lorem Ipsum </li>"
+msgstr ""
+
+#: elementor-options/about-eleven-option.php:127
+#: elementor-options/about-two-option.php:123
+#: elementor-options/faq-one-option.php:77
+#: elementor-options/faq-two-option.php:46
+#: includes/Widgets/SidebarNavmenu.php:106
+msgid "Is active?"
+msgstr ""
+
+#: elementor-options/about-eleven-option.php:139
+#: elementor-options/about-four-option.php:171
+#: elementor-options/about-one-option.php:166
+#: elementor-options/about-twelve-option.php:144
+#: elementor-options/about-two-option.php:135
+#: elementor-options/banner-three-option.php:83
+#: elementor-options/benefit-one-option.php:88
+#: elementor-options/faq-one-option.php:101
+#: elementor-options/features-two-option.php:124
+#: elementor-options/subscribe-two-option.php:67
+msgid "Image "
+msgstr ""
+
+#: elementor-options/about-eleven-option.php:151
+#: elementor-options/about-thirteen-option.php:135
+#: elementor-options/about-two-option.php:147
+#: elementor-options/tab-one-option.php:68
+msgid "Tab Lists"
+msgstr ""
+
+#: elementor-options/about-eleven-option.php:163
+#: elementor-options/features-two-option.php:133
+#: elementor-options/sidebar-call-action-two-option.php:62
+#: elementor-options/sidebar-call-action-two-option.php:140
+#: elementor-options/subscribe-three-option.php:58
+msgid "Shape "
+msgstr ""
+
+#: elementor-options/about-five-option.php:45
+#: elementor-options/about-fourteen-option.php:45
+#: elementor-options/about-one-option.php:45
+#: elementor-options/about-thirteen-option.php:45
+#: elementor-options/about-three-option.php:47
+#: elementor-options/about-two-option.php:46
+#: elementor-options/features-two-option.php:46
+#: elementor-options/footer-copyright-one-option.php:17
+#: elementor-options/footer-copyright-two-option.php:17
+#: elementor-options/video-three-option.php:46
+msgid "Add Text"
+msgstr ""
+
+#: elementor-options/about-five-option.php:66
+#: elementor-options/document-one-option.php:79
+#: elementor-options/document-two-option.php:79
+#: elementor-options/features-one-option.php:33
+#: elementor-options/header-option.php:134
+#: elementor-options/history-one-option.php:114
+#: elementor-options/portfolio-eight-option.php:68
+#: elementor-options/portfolio-five-option.php:44
+#: elementor-options/portfolio-four-option.php:43
+#: elementor-options/portfolio-one-option.php:80
+#: elementor-options/portfolio-seven-option.php:43
+#: elementor-options/portfolio-six-option.php:43
+#: elementor-options/portfolio-three-option.php:71
+#: elementor-options/portfolio-two-option.php:140
+#: elementor-options/pricing-one-option.php:104
+#: elementor-options/pricing-three-option.php:70
+#: elementor-options/pricing-two-option.php:123
+#: elementor-options/pricing-two-option.php:211
+#: elementor-options/process-one-option.php:68
+#: elementor-options/service-details-one-option.php:61
+#: elementor-options/service-five-option.php:32
+#: elementor-options/service-four-option.php:32
+#: elementor-options/service-one-option.php:66
+#: elementor-options/service-seven-option.php:56
+#: elementor-options/service-six-option.php:32
+#: elementor-options/service-three-option.php:54
+#: elementor-options/service-two-option.php:53
+#: elementor-options/sidebar-discount-option.php:59
+#: elementor-options/team-four-option.php:43
+#: elementor-options/team-one-option.php:67
+#: elementor-options/team-three-option.php:43
+#: elementor-options/team-two-option.php:67
+#: includes/Widgets/HomeShowCase.php:94 includes/Widgets/HomeShowCase.php:121
+#: includes/Widgets/SidebarNavmenu.php:90
+msgid "Url"
+msgstr ""
+
+#: elementor-options/about-five-option.php:84
+#: elementor-options/about-ten-option.php:70
+#: elementor-options/about-twelve-option.php:76
+#: elementor-options/certificate-one-option.php:34
+#: elementor-options/contact-form-two-option.php:86
+#: elementor-options/footer-contact-one-option.php:17
+#: elementor-options/footer-contact-one-option.php:44
+msgid "Add Content"
+msgstr ""
+
+#: elementor-options/about-five-option.php:85
+#: elementor-options/about-ten-option.php:71
+#: elementor-options/certificate-one-option.php:35
+msgid "Default Content"
+msgstr ""
+
+#: elementor-options/about-five-option.php:130
+#: elementor-options/about-nine-option.php:143
+#: elementor-options/about-ten-option.php:212
+#: elementor-options/about-three-option.php:140
+#: elementor-options/contact-form-three-option.php:52
+#: elementor-options/features-one-option.php:60
+#: elementor-options/footer-gallery-one-option.php:31
+#: elementor-options/funfact-one-option.php:127
+#: elementor-options/funfact-three-option.php:63
+#: elementor-options/gallery-five-option.php:19
+#: elementor-options/gallery-four-option.php:70
+#: elementor-options/gallery-three-option.php:70
+#: elementor-options/history-one-option.php:103
+#: elementor-options/history-two-option.php:104
+#: elementor-options/image-box-one-option.php:18
+#: elementor-options/image-box-two-option.php:18
+#: elementor-options/main-slider-one-option.php:96
+#: elementor-options/portfolio-eight-option.php:85
+#: elementor-options/portfolio-five-option.php:61
+#: elementor-options/portfolio-four-option.php:60
+#: elementor-options/portfolio-one-option.php:69
+#: elementor-options/portfolio-seven-option.php:60
+#: elementor-options/portfolio-six-option.php:60
+#: elementor-options/portfolio-three-option.php:88
+#: elementor-options/portfolio-two-option.php:129
+#: elementor-options/process-one-option.php:84
+#: elementor-options/process-two-option.php:69
+#: elementor-options/service-details-one-option.php:88
+#: elementor-options/service-four-option.php:71
+#: elementor-options/service-three-option.php:93
+#: elementor-options/service-two-option.php:96
+#: elementor-options/service-two-option.php:107
+#: elementor-options/sidebar-call-action-option.php:54
+#: elementor-options/tab-one-option.php:57
+#: elementor-options/team-five-option.php:177
+#: elementor-options/team-four-option.php:70
+#: elementor-options/team-one-option.php:94
+#: elementor-options/team-three-option.php:70
+#: elementor-options/team-two-option.php:94
+#: elementor-options/testimonial-four-option.php:107
+#: elementor-options/testimonial-one-option.php:104
+#: elementor-options/testimonial-six-option.php:100
+#: elementor-options/testimonial-three-option.php:94
+#: elementor-options/testimonial-two-option.php:140
+#: includes/Widgets/HomeShowCase.php:72
+msgid "Image"
+msgstr ""
+
+#: elementor-options/about-five-option.php:141
+#: elementor-options/award-one-option.php:79
+#: elementor-options/banner-two-option.php:119
+#: elementor-options/call-to-action-four-option.php:68
+#: elementor-options/call-to-action-three-option.php:58
+#: elementor-options/call-to-action-two-option.php:57
+#: elementor-options/concept-one-option.php:110
+#: elementor-options/concept-two-option.php:110
+#: elementor-options/counter-two-option.php:109
+#: elementor-options/document-two-option.php:106
+#: elementor-options/funfact-two-option.php:140
+#: elementor-options/funfact-two-option.php:161
+#: elementor-options/gallery-five-option.php:52
+#: elementor-options/process-one-option.php:107
+#: elementor-options/service-seven-option.php:117
+#: elementor-options/service-three-option.php:116
+#: elementor-options/sidebar-discount-option.php:75
+#: elementor-options/team-one-option.php:117
+#: elementor-options/testimonial-four-option.php:136
+#: elementor-options/testimonial-one-option.php:133
+#: elementor-options/testimonial-three-option.php:115
+#: elementor-options/video-one-option.php:82
+#: elementor-options/video-two-option.php:79
+msgid "Background Image"
+msgstr ""
+
+#: elementor-options/about-four-option.php:53
+#: elementor-options/about-ten-option.php:187
+#: elementor-options/about-three-option.php:64
+msgid "Progressbar Title"
+msgstr ""
+
+#: elementor-options/about-four-option.php:55
+#: elementor-options/about-ten-option.php:190
+#: elementor-options/about-three-option.php:66
+msgid "Add Progressbar Title"
+msgstr ""
+
+#: elementor-options/about-four-option.php:56
+#: elementor-options/about-three-option.php:67
+msgid "Experience"
+msgstr ""
+
+#: elementor-options/about-four-option.php:64
+#: elementor-options/about-nine-option.php:166
+#: elementor-options/about-ten-option.php:166
+#: elementor-options/about-three-option.php:75
+msgid "Progressbar Count"
+msgstr ""
+
+#: elementor-options/about-four-option.php:119
+#: elementor-options/about-one-option.php:115
+#: elementor-options/about-seven-option.php:92
+#: elementor-options/about-ten-option.php:129
+#: elementor-options/features-two-option.php:112
+#: elementor-options/image-box-one-option.php:74
+#: elementor-options/image-box-two-option.php:66
+#: elementor-options/video-three-option.php:118
+msgid "Check Lists"
+msgstr ""
+
+#: elementor-options/about-four-option.php:183
+#: elementor-options/about-nine-option.php:154
+#: elementor-options/about-seven-option.php:163
+#: elementor-options/about-ten-option.php:223
+#: elementor-options/about-thirteen-option.php:179
+#: elementor-options/banner-one-option.php:111
+#: elementor-options/counter-two-option.php:51
+msgid "Image Caption"
+msgstr ""
+
+#: elementor-options/about-four-option.php:185
+msgid "30 + Years Experience "
+msgstr ""
+
+#: elementor-options/about-fourteen-option.php:90
+#: elementor-options/about-fourteen-option.php:121
+#: elementor-options/about-nine-option.php:72
+#: elementor-options/about-nine-option.php:96
+#: elementor-options/call-to-action-four-option.php:20
+#: elementor-options/call-to-action-one-option.php:20
+#: elementor-options/call-to-action-three-option.php:20
+#: elementor-options/call-to-action-two-option.php:20
+#: elementor-options/footer-gallery-one-option.php:17
+#: elementor-options/footer-nav-one-option.php:16
+#: elementor-options/footer-news-one-option.php:18
+#: elementor-options/footer-subscribe-one-option.php:17
+#: elementor-options/opening-one-option.php:19
+#: elementor-options/opening-one-option.php:20
+#: elementor-options/sidebar-call-action-option.php:17
+#: elementor-options/sidebar-call-action-two-option.php:17
+#: elementor-options/sidebar-call-action-two-option.php:85
+#: elementor-options/sidebar-discount-option.php:17
+#: elementor-options/team-five-option.php:89
+msgid "Add Title"
+msgstr ""
+
+#: elementor-options/about-fourteen-option.php:99
+msgid "Progressbar Height %"
+msgstr ""
+
+#: elementor-options/about-fourteen-option.php:119
+msgid "Progress Count"
+msgstr ""
+
+#: elementor-options/about-fourteen-option.php:122
+msgid "80%"
+msgstr ""
+
+#: elementor-options/about-fourteen-option.php:130
+msgid "Progressbar Lists"
+msgstr ""
+
+#: elementor-options/about-nine-option.php:49
+msgid "Keyword Research"
+msgstr ""
+
+#: elementor-options/about-nine-option.php:57
+#: elementor-options/about-ten-option.php:79
+#: elementor-options/about-thirteen-option.php:85
+msgid "Icon One"
+msgstr ""
+
+#: elementor-options/about-nine-option.php:69
+msgid "Icon One Title"
+msgstr ""
+
+#: elementor-options/about-nine-option.php:81
+#: elementor-options/about-thirteen-option.php:111
+msgid "Icon Two"
+msgstr ""
+
+#: elementor-options/about-nine-option.php:93
+msgid "Icon Two Title"
+msgstr ""
+
+#: elementor-options/about-nine-option.php:105
+msgid "Checklist"
+msgstr ""
+
+#: elementor-options/about-nine-option.php:109
+msgid ""
+"<li class=\"benefit-one__list__item\">Many variations of passages of Lorem "
+"Ipsum </li>"
+msgstr ""
+
+#: elementor-options/about-nine-option.php:157
+#: elementor-options/about-ten-option.php:226
+#: elementor-options/about-thirteen-option.php:100
+#: elementor-options/about-thirteen-option.php:125
+#: elementor-options/counter-two-option.php:53
+msgid "Add Image Caption"
+msgstr ""
+
+#: elementor-options/about-nine-option.php:186
+#: elementor-options/about-one-option.php:178
+#: elementor-options/about-thirteen-option.php:188
+#: elementor-options/award-one-option.php:88
+#: elementor-options/banner-one-option.php:121
+#: elementor-options/banner-three-option.php:93
+#: elementor-options/banner-two-option.php:130
+#: elementor-options/error-page-option.php:81
+#: elementor-options/funfact-one-option.php:136
+#: elementor-options/funfact-three-option.php:84
+#: elementor-options/service-two-option.php:153
+#: elementor-options/testimonial-five-option.php:128
+msgid "Shape One"
+msgstr ""
+
+#: elementor-options/about-nine-option.php:195
+#: elementor-options/about-one-option.php:187
+#: elementor-options/about-thirteen-option.php:197
+#: elementor-options/award-one-option.php:97
+#: elementor-options/banner-one-option.php:130
+#: elementor-options/banner-three-option.php:102
+#: elementor-options/banner-two-option.php:139
+#: elementor-options/error-page-option.php:89
+#: elementor-options/funfact-one-option.php:146
+#: elementor-options/funfact-three-option.php:93
+#: elementor-options/service-two-option.php:161
+#: elementor-options/testimonial-five-option.php:137
+msgid "Shape Two"
+msgstr ""
+
+#: elementor-options/about-one-option.php:43
+msgid "Summary "
+msgstr ""
+
+#: elementor-options/about-six-option.php:115
+#: elementor-options/benefit-one-option.php:76
+msgid "Checklist Lists"
+msgstr ""
+
+#: elementor-options/about-thirteen-option.php:98
+msgid "Icon One Caption"
+msgstr ""
+
+#: elementor-options/about-thirteen-option.php:123
+msgid "Icon Two Caption"
+msgstr ""
+
+#: elementor-options/about-three-option.php:96
+msgid "Client Images"
+msgstr ""
+
+#: elementor-options/about-three-option.php:105
+#: elementor-options/about-three-option.php:107
+msgid "Client Image Text"
+msgstr ""
+
+#: elementor-options/about-three-option.php:108
+msgid "5k+"
+msgstr ""
+
+#: elementor-options/about-three-option.php:116
+#: elementor-options/about-three-option.php:118
+msgid "Client Image Title"
+msgstr ""
+
+#: elementor-options/about-three-option.php:119
+msgid "Default Image Title"
+msgstr ""
+
+#: elementor-options/about-three-option.php:151
+msgid "Image Caption One Title"
+msgstr ""
+
+#: elementor-options/about-three-option.php:153
+#: elementor-options/about-three-option.php:203
+msgid "Caption Title"
+msgstr ""
+
+#: elementor-options/about-three-option.php:154
+#: elementor-options/about-three-option.php:204
+msgid "Drive Website Traffic"
+msgstr ""
+
+#: elementor-options/about-three-option.php:162
+msgid "Caption One Url"
+msgstr ""
+
+#: elementor-options/about-three-option.php:178
+msgid "Image Caption One Summary Text"
+msgstr ""
+
+#: elementor-options/about-three-option.php:180
+#: elementor-options/about-three-option.php:230
+#: elementor-options/about-three-option.php:275
+msgid "Caption Summary"
+msgstr ""
+
+#: elementor-options/about-three-option.php:189
+msgid "Caption One Icon"
+msgstr ""
+
+#: elementor-options/about-three-option.php:201
+msgid "Image Caption Two Title"
+msgstr ""
+
+#: elementor-options/about-three-option.php:212
+msgid "Caption Two Url"
+msgstr ""
+
+#: elementor-options/about-three-option.php:228
+msgid "Image Caption Two Summary Text"
+msgstr ""
+
+#: elementor-options/about-three-option.php:239
+msgid "Caption Two Icon"
+msgstr ""
+
+#: elementor-options/about-three-option.php:251
+msgid "Image Discount Number"
+msgstr ""
+
+#: elementor-options/about-three-option.php:253
+msgid "Discount Number"
+msgstr ""
+
+#: elementor-options/about-three-option.php:254
+msgid "40"
+msgstr ""
+
+#: elementor-options/about-three-option.php:262
+msgid "Image Discount Symbol"
+msgstr ""
+
+#: elementor-options/about-three-option.php:264
+msgid "Discount Symbol"
+msgstr ""
+
+#: elementor-options/about-three-option.php:265
+#: elementor-options/funfact-four-option.php:55
+#: elementor-options/funfact-one-option.php:108
+#: elementor-options/funfact-three-option.php:55
+#: elementor-options/funfact-two-option.php:120
+msgid "%"
+msgstr ""
+
+#: elementor-options/about-three-option.php:273
+msgid "Image Discount Text"
+msgstr ""
+
+#: elementor-options/about-twelve-option.php:97
+msgid "Feature Lists"
+msgstr ""
+
+#: elementor-options/about-twelve-option.php:109
+#: elementor-options/image-box-two-option.php:27
+#: elementor-options/image-box-two-option.php:29
+#: elementor-options/video-one-option.php:39
+#: elementor-options/video-three-option.php:82
+#: elementor-options/video-two-option.php:59
+msgid "Video Url"
+msgstr ""
+
+#: elementor-options/about-twelve-option.php:111
+msgid "Add Video Url"
+msgstr ""
+
+#: elementor-options/about-twelve-option.php:121
+msgid "Video Bg Image "
+msgstr ""
+
+#: elementor-options/about-twelve-option.php:153
+#: elementor-options/search-box-option.php:32
+msgid "Logo"
+msgstr ""
+
+#: elementor-options/about-twelve-option.php:162
+#: elementor-options/history-one-option.php:141
+#: elementor-options/process-one-option.php:116
+#: elementor-options/service-five-option.php:71
+#: elementor-options/service-one-option.php:106
+#: elementor-options/service-seven-option.php:95
+#: elementor-options/service-six-option.php:71
+#: elementor-options/sidebar-call-action-option.php:63
+#: elementor-options/tab-one-option.php:79
+#: elementor-options/testimonial-one-option.php:142
+#: elementor-options/testimonial-two-option.php:149
+#: includes/Widgets/Shape.php:15 includes/Widgets/Shape.php:65
+msgid "Shape"
+msgstr ""
+
+#: elementor-options/about-two-option.php:159
+msgid "Shape One "
+msgstr ""
+
+#: elementor-options/about-two-option.php:168
+msgid "Shape Two "
+msgstr ""
+
+#: elementor-options/about-two-option.php:177
+msgid "Shape Three "
+msgstr ""
+
+#: elementor-options/award-one-option.php:24
+msgid "Best Counseling"
+msgstr ""
+
+#: elementor-options/award-one-option.php:34
+msgid "Year"
+msgstr ""
+
+#: elementor-options/award-one-option.php:36
+msgid "Add year text"
+msgstr ""
+
+#: elementor-options/award-one-option.php:37
+msgid "2012"
+msgstr ""
+
+#: elementor-options/award-one-option.php:68
+msgid "Award Lists"
+msgstr ""
+
+#: elementor-options/banner-one-option.php:19
+#: elementor-options/banner-three-option.php:19
+#: elementor-options/banner-two-option.php:19
+#: elementor-options/heading-one-option.php:20
+#: elementor-options/main-slider-one-option.php:21
+#: elementor-options/opening-one-option.php:69
+#: elementor-options/service-three-option.php:19
+#: elementor-options/service-two-option.php:20
+#: elementor-options/service-two-option.php:45
+#: elementor-options/testimonial-five-option.php:27
+#: elementor-options/testimonial-six-option.php:27
+#: elementor-options/testimonial-three-option.php:20
+msgid "Awesome Title"
+msgstr ""
+
+#: elementor-options/banner-one-option.php:29
+#: elementor-options/banner-three-option.php:29
+#: elementor-options/banner-two-option.php:29
+#: elementor-options/main-slider-one-option.php:31
+#: elementor-options/subscribe-two-option.php:27
+msgid "Sub Title"
+msgstr ""
+
+#: elementor-options/banner-one-option.php:31
+#: elementor-options/banner-three-option.php:31
+#: elementor-options/banner-two-option.php:31
+#: elementor-options/main-slider-one-option.php:33
+msgid "Add paragraph text"
+msgstr ""
+
+#: elementor-options/banner-one-option.php:44
+#: elementor-options/banner-three-option.php:44
+#: elementor-options/banner-two-option.php:44
+#: elementor-options/main-slider-one-option.php:72
+msgid "Get In Touch"
+msgstr ""
+
+#: elementor-options/banner-one-option.php:68
+msgid "Button"
+msgstr ""
+
+#: elementor-options/banner-one-option.php:139
+#: elementor-options/error-page-option.php:97
+msgid "Shape Three"
+msgstr ""
+
+#: elementor-options/banner-one-option.php:148
+#: elementor-options/error-page-option.php:105
+msgid "Shape Four"
+msgstr ""
+
+#: elementor-options/banner-one-option.php:157
+msgid "Shape Five"
+msgstr ""
+
+#: elementor-options/banner-one-option.php:166
+msgid "Shape Six"
+msgstr ""
+
+#: elementor-options/banner-one-option.php:175
+msgid "Shape Seven"
+msgstr ""
+
+#: elementor-options/banner-three-option.php:111
+msgid "Star Image One"
+msgstr ""
+
+#: elementor-options/banner-three-option.php:120
+msgid "Star Image Two"
+msgstr ""
+
+#: elementor-options/banner-three-option.php:129
+msgid "Star Image Three"
+msgstr ""
+
+#: elementor-options/banner-three-option.php:138
+msgid "Star Image Four"
+msgstr ""
+
+#: elementor-options/banner-three-option.php:147
+msgid "Star Image Five"
+msgstr ""
+
+#: elementor-options/banner-three-option.php:156
+msgid "Star Image Six"
+msgstr ""
+
+#: elementor-options/banner-three-option.php:165
+msgid "Star Image Seven"
+msgstr ""
+
+#: elementor-options/banner-three-option.php:174
+msgid "Star Image Eight"
+msgstr ""
+
+#: elementor-options/banner-three-option.php:183
+msgid "Star Image Nine"
+msgstr ""
+
+#: elementor-options/banner-two-option.php:110
+msgid "Image Four"
+msgstr ""
+
+#: elementor-options/blog-option.php:5
+msgid "Blog Header"
+msgstr ""
+
+#: elementor-options/blog-option.php:46
+msgid "Post Options"
+msgstr ""
+
+#: elementor-options/blog-option.php:55
+#: elementor-options/footer-news-one-option.php:28
+#: elementor-options/shop-option-two.php:16
+#: elementor-options/shop-option.php:17 elementor-options/woo-option.php:62
+msgid "Number Of Posts"
+msgstr ""
+
+#: elementor-options/blog-option.php:76
+#: elementor-options/footer-news-one-option.php:49
+#: elementor-options/shop-option-two.php:46
+#: elementor-options/shop-option.php:47 elementor-options/woo-option.php:123
+msgid "Select Order"
+msgstr ""
+
+#: elementor-options/blog-option.php:80
+#: elementor-options/footer-news-one-option.php:53
+#: elementor-options/shop-option-two.php:50
+#: elementor-options/shop-option.php:51 elementor-options/woo-option.php:127
+msgid "DESC"
+msgstr ""
+
+#: elementor-options/blog-option.php:81
+#: elementor-options/footer-news-one-option.php:54
+#: elementor-options/shop-option-two.php:51
+#: elementor-options/shop-option.php:52 elementor-options/woo-option.php:128
+msgid "ASC"
+msgstr ""
+
+#: elementor-options/blog-option.php:89
+msgid "Post Category"
+msgstr ""
+
+#: elementor-options/blog-option.php:98
+msgid "Enable Pagination?"
+msgstr ""
+
+#: elementor-options/blog-option.php:110 elementor-options/blog-option.php:112
+msgid "Read More"
+msgstr ""
+
+#: elementor-options/call-to-action-four-option.php:31
+msgid "Text"
+msgstr ""
+
+#: elementor-options/concept-one-option.php:42
+#: elementor-options/concept-two-option.php:42
+#: elementor-options/testimonial-five-option.php:48
+msgid "Section Summary"
+msgstr ""
+
+#: elementor-options/concept-one-option.php:44
+#: elementor-options/concept-two-option.php:44
+msgid "Add summary"
+msgstr ""
+
+#: elementor-options/concept-one-option.php:59
+#: elementor-options/concept-one-option.php:72
+#: elementor-options/concept-two-option.php:59
+#: elementor-options/concept-two-option.php:72
+#: elementor-options/counter-two-option.php:67
+#: elementor-options/funfact-four-option.php:25
+#: elementor-options/funfact-three-option.php:25
+#: elementor-options/funfact-two-option.php:90
+msgid "Default  Text"
+msgstr ""
+
+#: elementor-options/concept-one-option.php:79
+#: elementor-options/concept-two-option.php:79
+#: elementor-options/document-one-option.php:55
+#: elementor-options/document-one-option.php:67
+#: elementor-options/document-two-option.php:55
+#: elementor-options/document-two-option.php:67
+#: elementor-options/footer-gallery-one-option.php:42
+#: elementor-options/image-box-one-option.php:62
+#: elementor-options/image-box-two-option.php:54
+#: elementor-options/video-three-option.php:106
+msgid "Check Icon"
+msgstr ""
+
+#: elementor-options/concept-one-option.php:91
+#: elementor-options/concept-two-option.php:91
+msgid "Feature List One"
+msgstr ""
+
+#: elementor-options/concept-one-option.php:119
+#: elementor-options/contact-form-four-option.php:62
+#: elementor-options/contact-form-one-option.php:53
+#: elementor-options/contact-form-three-option.php:62
+#: elementor-options/service-one-option.php:128
+#: elementor-options/testimonial-five-option.php:157
+msgid "Background Shape"
+msgstr ""
+
+#: elementor-options/concept-two-option.php:119
+msgid "Background Shape One"
+msgstr ""
+
+#: elementor-options/concept-two-option.php:128
+msgid "Background Shape Two"
+msgstr ""
+
+#: elementor-options/contact-form-five-option.php:6
+#: elementor-options/contact-form-four-option.php:6
+#: elementor-options/contact-form-one-option.php:6
+#: elementor-options/contact-form-three-option.php:6
+#: elementor-options/contact-form-two-option.php:6
+#: includes/Widgets/ContactForm.php:15
+msgid "Contact Form"
+msgstr ""
+
+#: elementor-options/contact-form-four-option.php:17
+#: elementor-options/sidebar-discount-option.php:93
+#: elementor-options/testimonial-five-option.php:17
+#: elementor-options/testimonial-six-option.php:17
+msgid "Title Image"
+msgstr ""
+
+#: elementor-options/contact-form-two-option.php:75
+msgid "Have any question?"
+msgstr ""
+
+#: elementor-options/contact-form-two-option.php:87
+msgid "<a href=\"tel:+92(8800)-8960\">Free + 23 (000)-8050</a>"
+msgstr ""
+
+#: elementor-options/contact-form-two-option.php:107
+#: elementor-options/contact-info-one-option.php:87
+#: elementor-options/footer-contact-one-option.php:65
+#: includes/Widgets/ContactInfo.php:15
+msgid "Contact Info"
+msgstr ""
+
+#: elementor-options/contact-info-one-option.php:16
+msgid "Do you still<br> have questions?"
+msgstr ""
+
+#: elementor-options/contact-info-one-option.php:26
+msgid "Call Anytime<a href=\"tel:+9288009850\">+92 (8800) - 9850</a>"
+msgstr ""
+
+#: elementor-options/contact-info-one-option.php:57
+msgid "Write email"
+msgstr ""
+
+#: elementor-options/contact-info-one-option.php:68
+msgid "<a href=\"mailto:needhelp@company.com\">needhelp@company.com</a>"
+msgstr ""
+
+#: elementor-options/counter-one-option.php:24
+msgid "Projects Completed"
+msgstr ""
+
+#: elementor-options/counter-one-option.php:31
+#: elementor-options/counter-two-option.php:74
+#: elementor-options/funfact-four-option.php:32
+#: elementor-options/funfact-one-option.php:83
+#: elementor-options/funfact-three-option.php:32
+#: elementor-options/funfact-two-option.php:97
+msgid "Number"
+msgstr ""
+
+#: elementor-options/counter-one-option.php:33
+#: elementor-options/counter-two-option.php:76
+#: elementor-options/funfact-four-option.php:34
+#: elementor-options/funfact-one-option.php:85
+#: elementor-options/funfact-three-option.php:34
+#: elementor-options/funfact-two-option.php:99
+msgid "Add Number"
+msgstr ""
+
+#: elementor-options/counter-one-option.php:34
+#: elementor-options/counter-two-option.php:77
+msgid "680"
+msgstr ""
+
+#: elementor-options/counter-one-option.php:55
+msgid "Count Lists"
+msgstr ""
+
+#: elementor-options/counter-two-option.php:97
+msgid "Counter Lists"
+msgstr ""
+
+#: elementor-options/document-one-option.php:22
+#: elementor-options/document-one-option.php:35
+#: elementor-options/document-two-option.php:22
+#: elementor-options/document-two-option.php:35
+msgid "Default Title Text"
+msgstr ""
+
+#: elementor-options/document-one-option.php:44
+#: elementor-options/document-two-option.php:44
+msgid "SubTitle"
+msgstr ""
+
+#: elementor-options/document-one-option.php:47
+#: elementor-options/document-two-option.php:47
+msgid "Add subtitle"
+msgstr ""
+
+#: elementor-options/document-one-option.php:48
+#: elementor-options/document-two-option.php:48
+msgid "Default Subtitle Text"
+msgstr ""
+
+#: elementor-options/document-one-option.php:95
+msgid "Department Lists"
+msgstr ""
+
+#: elementor-options/document-two-option.php:95
+msgid "Document Lists"
+msgstr ""
+
+#: elementor-options/error-page-option.php:18
+msgid " Title"
+msgstr ""
+
+#: elementor-options/error-page-option.php:32
+msgid " Sub Title"
+msgstr ""
+
+#: elementor-options/error-page-option.php:36
+msgid "Default sub title"
+msgstr ""
+
+#: elementor-options/error-page-option.php:43
+msgid " Search Placeholder"
+msgstr ""
+
+#: elementor-options/error-page-option.php:46
+msgid "Add Search Placeholder"
+msgstr ""
+
+#: elementor-options/error-page-option.php:47
+msgid "Search Here"
+msgstr ""
+
+#: elementor-options/error-page-option.php:56
+msgid "Back to Home"
+msgstr ""
+
+#: elementor-options/faq-one-option.php:51
+#: elementor-options/faq-two-option.php:22
+msgid "Question"
+msgstr ""
+
+#: elementor-options/faq-one-option.php:54
+#: elementor-options/faq-two-option.php:24
+msgid "Add Question"
+msgstr ""
+
+#: elementor-options/faq-one-option.php:55
+#: elementor-options/faq-two-option.php:25
+msgid "Default Question"
+msgstr ""
+
+#: elementor-options/faq-one-option.php:65
+#: elementor-options/faq-two-option.php:35
+msgid "Answer"
+msgstr ""
+
+#: elementor-options/faq-one-option.php:68
+#: elementor-options/faq-two-option.php:37
+msgid "Add Answer"
+msgstr ""
+
+#: elementor-options/faq-one-option.php:69
+#: elementor-options/faq-two-option.php:38
+msgid "Default Answer"
+msgstr ""
+
+#: elementor-options/faq-one-option.php:89
+msgid "FAQ List"
+msgstr ""
+
+#: elementor-options/faq-two-option.php:59 includes/Widgets/Faq.php:15
+msgid "FAQ"
+msgstr ""
+
+#: elementor-options/features-one-option.php:71
+msgid "Features List"
+msgstr ""
+
+#: elementor-options/features-two-option.php:56
+msgid "Learn More"
+msgstr ""
+
+#: elementor-options/footer-contact-one-option.php:19
+#: elementor-options/sidebar-call-action-option.php:30
+#: elementor-options/sidebar-discount-option.php:51
+msgid "Contact"
+msgstr ""
+
+#: elementor-options/footer-contact-one-option.php:45
+msgid "<a href=\"tel:+8801775-338747\">(303) 555-0105</a>"
+msgstr ""
+
+#: elementor-options/footer-copyright-one-option.php:19
+#: elementor-options/footer-copyright-two-option.php:19
+msgid "&copy; Layerdrops"
+msgstr ""
+
+#: elementor-options/footer-gallery-one-option.php:19
+#: elementor-options/gallery-five-option.php:42
+#: includes/Widgets/Gallery.php:15
+msgid "Gallery"
+msgstr ""
+
+#: elementor-options/footer-gallery-one-option.php:54
+msgid "Gallery List"
+msgstr ""
+
+#: elementor-options/footer-nav-one-option.php:5
+msgid " Menu Content"
+msgstr ""
+
+#: elementor-options/footer-nav-one-option.php:18
+msgid "Company"
+msgstr ""
+
+#: elementor-options/footer-nav-one-option.php:29
+#: elementor-options/header-option.php:49
+msgid "Select Nav Menu"
+msgstr ""
+
+#: elementor-options/footer-nav-one-option.php:40
+msgid "Nav Menus"
+msgstr ""
+
+#: elementor-options/footer-news-one-option.php:20
+msgid "News"
+msgstr ""
+
+#: elementor-options/footer-subscribe-one-option.php:19
+msgid "Newsletter"
+msgstr ""
+
+#: elementor-options/footer-subscribe-one-option.php:29
+#: elementor-options/subscribe-one-option.php:27
+#: elementor-options/subscribe-three-option.php:28
+#: elementor-options/subscribe-two-option.php:37
+msgid "Add Mailchimp URL"
+msgstr ""
+
+#: elementor-options/footer-subscribe-one-option.php:39
+#: elementor-options/subscribe-one-option.php:37
+#: elementor-options/subscribe-three-option.php:38
+#: elementor-options/subscribe-two-option.php:47
+msgid "Input Placeholder Text"
+msgstr ""
+
+#: elementor-options/footer-subscribe-one-option.php:41
+#: elementor-options/subscribe-one-option.php:39
+#: elementor-options/subscribe-three-option.php:40
+#: elementor-options/subscribe-two-option.php:49
+msgid "Email address"
+msgstr ""
+
+#: elementor-options/footer-subscribe-one-option.php:51
+#: elementor-options/subscribe-one-option.php:49
+#: elementor-options/subscribe-three-option.php:50
+#: elementor-options/subscribe-two-option.php:59
+#: includes/Widgets/Subscribe.php:15
+msgid "Subscribe"
+msgstr ""
+
+#: elementor-options/footer-top-one-option.php:17
+#: elementor-options/footer-top-two-option.php:17
+#: elementor-options/header-option.php:14
+msgid "Light Logo"
+msgstr ""
+
+#: elementor-options/footer-top-one-option.php:28
+#: elementor-options/footer-top-two-option.php:28
+#: elementor-options/header-option.php:25
+msgid "Logo Dimension"
+msgstr ""
+
+#: elementor-options/footer-top-one-option.php:30
+#: elementor-options/footer-top-two-option.php:30
+#: elementor-options/header-option.php:27
+msgid "Set Custom Logo Size."
+msgstr ""
+
+#: elementor-options/footer-top-one-option.php:43
+#: elementor-options/footer-top-two-option.php:43
+#: elementor-options/header-option.php:398
+#: elementor-options/header-option.php:493
+#: elementor-options/team-five-option.php:129
+#: includes/Widgets/SidebarCaseInfo.php:100
+msgid "Select Icon"
+msgstr ""
+
+#: elementor-options/footer-top-one-option.php:56
+#: elementor-options/footer-top-two-option.php:56
+#: elementor-options/header-option.php:411
+#: elementor-options/header-option.php:504
+#: elementor-options/team-five-option.php:142
+#: includes/Widgets/SidebarCaseInfo.php:113
+msgid "Add Url"
+msgstr ""
+
+#: elementor-options/footer-top-one-option.php:72
+#: elementor-options/footer-top-two-option.php:72
+#: elementor-options/header-option.php:427
+#: elementor-options/header-option.php:520
+#: elementor-options/team-five-option.php:158
+#: includes/Widgets/SidebarCaseInfo.php:129
+msgid "Social Icons"
+msgstr ""
+
+#: elementor-options/funfact-four-option.php:35
+#: elementor-options/funfact-one-option.php:86
+#: elementor-options/funfact-three-option.php:35
+#: elementor-options/funfact-two-option.php:100
+msgid "140"
+msgstr ""
+
+#: elementor-options/funfact-four-option.php:42
+#: elementor-options/funfact-one-option.php:94
+#: elementor-options/funfact-three-option.php:42
+#: elementor-options/funfact-two-option.php:107
+msgid "Symbol One"
+msgstr ""
+
+#: elementor-options/funfact-four-option.php:44
+#: elementor-options/funfact-four-option.php:54
+#: elementor-options/funfact-one-option.php:96
+#: elementor-options/funfact-one-option.php:107
+#: elementor-options/funfact-three-option.php:44
+#: elementor-options/funfact-three-option.php:54
+#: elementor-options/funfact-two-option.php:109
+#: elementor-options/funfact-two-option.php:119
+msgid "Add Symbol"
+msgstr ""
+
+#: elementor-options/funfact-four-option.php:45
+#: elementor-options/funfact-one-option.php:97
+#: elementor-options/funfact-three-option.php:45
+#: elementor-options/funfact-two-option.php:110
+msgid "+"
+msgstr ""
+
+#: elementor-options/funfact-four-option.php:52
+#: elementor-options/funfact-one-option.php:105
+#: elementor-options/funfact-three-option.php:52
+#: elementor-options/funfact-two-option.php:117
+msgid "Symbol Two"
+msgstr ""
+
+#: elementor-options/funfact-four-option.php:81
+#: elementor-options/funfact-three-option.php:73
+#: elementor-options/funfact-two-option.php:150
+msgid "Funfact Lists"
+msgstr ""
+
+#: elementor-options/funfact-one-option.php:31
+#: elementor-options/process-one-option.php:30
+#: elementor-options/process-two-option.php:30
+msgid "Subtitle"
+msgstr ""
+
+#: elementor-options/funfact-one-option.php:34
+#: elementor-options/process-one-option.php:33
+#: elementor-options/process-two-option.php:33
+msgid "Default Subtitle"
+msgstr ""
+
+#: elementor-options/funfact-one-option.php:75
+msgid "Conversation Rate Increased"
+msgstr ""
+
+#: elementor-options/funfact-one-option.php:116
+msgid "Funfact List"
+msgstr ""
+
+#: elementor-options/funfact-one-option.php:155
+#: elementor-options/gallery-five-option.php:63
+msgid "Icon Image"
+msgstr ""
+
+#: elementor-options/funfact-one-option.php:167
+msgid "Sponsor"
+msgstr ""
+
+#: elementor-options/funfact-one-option.php:178
+msgid "Sponsor Title"
+msgstr ""
+
+#: elementor-options/funfact-one-option.php:191
+#: elementor-options/gallery-one-option.php:19
+#: elementor-options/gallery-two-option.php:19
+#: includes/Widgets/Sponsors.php:83
+msgid "Add Image"
+msgstr ""
+
+#: elementor-options/funfact-one-option.php:199
+#: includes/Widgets/Sponsors.php:91
+msgid "Sponsor Items"
+msgstr ""
+
+#: elementor-options/funfact-two-option.php:42
+msgid "Sub Title Image"
+msgstr ""
+
+#: elementor-options/gallery-five-option.php:6
+#: elementor-options/gallery-four-option.php:6
+#: elementor-options/gallery-three-option.php:6
+#: elementor-options/gallery-two-option.php:6
+#: elementor-options/portfolio-four-option.php:6
+#: elementor-options/portfolio-one-option.php:6
+msgid "Gallery Content"
+msgstr ""
+
+#: elementor-options/gallery-four-option.php:31
+#: elementor-options/gallery-three-option.php:31
+#: elementor-options/portfolio-two-option.php:57
+msgid "Filter Name"
+msgstr ""
+
+#: elementor-options/gallery-four-option.php:33
+#: elementor-options/gallery-three-option.php:33
+#: elementor-options/portfolio-two-option.php:59
+msgid "Add Filter Name"
+msgstr ""
+
+#: elementor-options/gallery-four-option.php:34
+#: elementor-options/gallery-three-option.php:34
+#: elementor-options/portfolio-two-option.php:60
+msgid "Default Name"
+msgstr ""
+
+#: elementor-options/gallery-four-option.php:41
+#: elementor-options/gallery-three-option.php:41
+#: elementor-options/portfolio-two-option.php:67
+#: elementor-options/portfolio-two-option.php:106
+msgid "Filter Slug"
+msgstr ""
+
+#: elementor-options/gallery-four-option.php:43
+#: elementor-options/gallery-three-option.php:43
+#: elementor-options/portfolio-two-option.php:69
+#: elementor-options/portfolio-two-option.php:108
+msgid "Add Filter Slug"
+msgstr ""
+
+#: elementor-options/gallery-four-option.php:44
+#: elementor-options/gallery-four-option.php:95
+#: elementor-options/gallery-three-option.php:44
+#: elementor-options/gallery-three-option.php:84
+#: elementor-options/portfolio-two-option.php:70
+#: elementor-options/portfolio-two-option.php:109
+msgid "default-slug"
+msgstr ""
+
+#: elementor-options/gallery-four-option.php:51
+#: elementor-options/gallery-three-option.php:51
+#: elementor-options/portfolio-two-option.php:77
+msgid "Filter"
+msgstr ""
+
+#: elementor-options/gallery-four-option.php:93
+#: elementor-options/gallery-three-option.php:82
+msgid "Slug List"
+msgstr ""
+
+#: elementor-options/gallery-four-option.php:103
+msgid "projects"
+msgstr ""
+
+#: elementor-options/gallery-one-option.php:30
+#: elementor-options/gallery-three-option.php:92
+msgid "Column"
+msgstr ""
+
+#: elementor-options/gallery-one-option.php:34
+#: elementor-options/gallery-three-option.php:96
+msgid "col-lg-2"
+msgstr ""
+
+#: elementor-options/gallery-one-option.php:35
+#: elementor-options/gallery-three-option.php:97
+msgid "col-lg-3"
+msgstr ""
+
+#: elementor-options/gallery-one-option.php:36
+#: elementor-options/gallery-three-option.php:98
+msgid "col-lg-4"
+msgstr ""
+
+#: elementor-options/gallery-one-option.php:37
+#: elementor-options/gallery-three-option.php:99
+msgid "col-lg-6"
+msgstr ""
+
+#: elementor-options/gallery-one-option.php:38
+#: elementor-options/gallery-three-option.php:100
+msgid "col-lg-8"
+msgstr ""
+
+#: elementor-options/gallery-one-option.php:47
+#: elementor-options/gallery-two-option.php:31
+msgid "Gallery Items"
+msgstr ""
+
+#: elementor-options/gallery-three-option.php:109
+msgid "Gallery Images"
+msgstr ""
+
+#: elementor-options/header-option.php:6
+msgid "Site Logo"
+msgstr ""
+
+#: elementor-options/header-option.php:41
+msgid "Navigation"
+msgstr ""
+
+#: elementor-options/header-option.php:74
+msgid "Topbar"
+msgstr ""
+
+#: elementor-options/header-option.php:97
+msgid "Topbar Right Info Text"
+msgstr ""
+
+#: elementor-options/header-option.php:99
+msgid "30 Commercial Road Fratton, Australia "
+msgstr ""
+
+#: elementor-options/header-option.php:108
+#: elementor-options/header-option.php:167
+msgid "Topbar Info"
+msgstr ""
+
+#: elementor-options/header-option.php:126
+msgid "Call for Anything"
+msgstr ""
+
+#: elementor-options/header-option.php:146
+msgid "+088 57 00 24 51"
+msgstr ""
+
+#: elementor-options/header-option.php:189
+#: elementor-options/history-one-option.php:92
+#: elementor-options/history-one-option.php:95
+#: elementor-options/history-two-option.php:58
+#: elementor-options/history-two-option.php:61
+#: elementor-options/service-details-one-option.php:50
+#: elementor-options/service-details-one-option.php:54
+#: includes/SidebarWidget/RecentPost.php:80
+msgid "Date"
+msgstr ""
+
+#: elementor-options/header-option.php:192
+msgid "Mon to Sat: 9:00am – 6:00pm Sun: Closed"
+msgstr ""
+
+#: elementor-options/header-option.php:203
+msgid "Time Title"
+msgstr ""
+
+#: elementor-options/header-option.php:205
+msgid "Sunday - Closed"
+msgstr ""
+
+#: elementor-options/header-option.php:216
+msgid "Time Content"
+msgstr ""
+
+#: elementor-options/header-option.php:218
+msgid "Mon to Sat: 8.00 am - 7.00 pm"
+msgstr ""
+
+#: elementor-options/header-option.php:229
+msgid "Time Icon"
+msgstr ""
+
+#: elementor-options/header-option.php:245
+msgid "Others"
+msgstr ""
+
+#: elementor-options/header-option.php:253
+msgid "Enable Search?"
+msgstr ""
+
+#: elementor-options/header-option.php:265
+msgid "Enable Cart?"
+msgstr ""
+
+#: elementor-options/header-option.php:280
+msgid "Contact Us"
+msgstr ""
+
+#: elementor-options/header-option.php:304
+msgid "Call Text"
+msgstr ""
+
+#: elementor-options/header-option.php:307
+#: elementor-options/sidebar-call-action-two-option.php:100
+msgid "Call Anytime"
+msgstr ""
+
+#: elementor-options/header-option.php:315
+#: elementor-options/sidebar-call-action-two-option.php:108
+msgid "Call Number"
+msgstr ""
+
+#: elementor-options/header-option.php:318
+msgid "(303) 555-0105"
+msgstr ""
+
+#: elementor-options/header-option.php:326
+#: elementor-options/sidebar-call-action-two-option.php:118
+msgid "Call Url"
+msgstr ""
+
+#: elementor-options/header-option.php:329
+msgid "tel:+8801775-338747"
+msgstr ""
+
+#: elementor-options/header-option.php:337
+msgid "Call Icon"
+msgstr ""
+
+#: elementor-options/header-option.php:349
+msgid "Enable Login?"
+msgstr ""
+
+#: elementor-options/header-option.php:362
+msgid "Login Url"
+msgstr ""
+
+#: elementor-options/header-option.php:381
+msgid "Login Icon"
+msgstr ""
+
+#: elementor-options/header-option.php:451
+msgid "Mobile Drawer"
+msgstr ""
+
+#: elementor-options/header-option.php:460
+msgid "Mobile Drawer Logo"
+msgstr ""
+
+#: elementor-options/header-option.php:471
+msgid "Email"
+msgstr ""
+
+#: elementor-options/header-option.php:473
+msgid "Add Email"
+msgstr ""
+
+#: elementor-options/header-option.php:481
+msgid "Phone"
+msgstr ""
+
+#: elementor-options/header-option.php:483
+msgid "Phone Number"
+msgstr ""
+
+#: elementor-options/heading-one-option.php:6
+msgid "Section Heading"
+msgstr ""
+
+#: elementor-options/heading-one-option.php:33
+#: elementor-options/service-three-option.php:30
+#: elementor-options/service-two-option.php:31
+#: elementor-options/testimonial-five-option.php:38
+#: elementor-options/testimonial-six-option.php:38
+#: elementor-options/testimonial-three-option.php:31
+msgid "Awesome Sub Title"
+msgstr ""
+
+#: elementor-options/history-one-option.php:6
+#: elementor-options/history-two-option.php:6
+msgid "History Content"
+msgstr ""
+
+#: elementor-options/history-one-option.php:17
+#: elementor-options/history-two-option.php:17
+msgid "Section Icon"
+msgstr ""
+
+#: elementor-options/history-one-option.php:96
+msgid "28 January 2023"
+msgstr ""
+
+#: elementor-options/history-one-option.php:130
+#: elementor-options/history-two-option.php:162
+msgid "History List"
+msgstr ""
+
+#: elementor-options/history-two-option.php:62
+msgid "2023"
+msgstr ""
+
+#: elementor-options/history-two-option.php:69
+msgid "Title One"
+msgstr ""
+
+#: elementor-options/history-two-option.php:72
+#: elementor-options/history-two-option.php:73
+msgid "Default Title One"
+msgstr ""
+
+#: elementor-options/history-two-option.php:82
+msgid "Subtitle One"
+msgstr ""
+
+#: elementor-options/history-two-option.php:85
+#: elementor-options/history-two-option.php:86
+msgid "Default Subtitle One"
+msgstr ""
+
+#: elementor-options/history-two-option.php:115
+msgid "Title Two"
+msgstr ""
+
+#: elementor-options/history-two-option.php:118
+#: elementor-options/history-two-option.php:119
+msgid "Default Title Two"
+msgstr ""
+
+#: elementor-options/history-two-option.php:128
+msgid "Subtitle Two"
+msgstr ""
+
+#: elementor-options/history-two-option.php:131
+#: elementor-options/history-two-option.php:132
+msgid "Default Subtitle Two"
+msgstr ""
+
+#: elementor-options/history-two-option.php:142
+#: elementor-options/history-two-option.php:143
+msgid "Default Summary Two"
+msgstr ""
+
+#: elementor-options/icon-box-one-option.php:34
+#: elementor-options/icon-box-two-option.php:22
+msgid "Book Appointment "
+msgstr ""
+
+#: elementor-options/icon-box-one-option.php:57
+#: elementor-options/icon-box-two-option.php:44
+msgid "Items"
+msgstr ""
+
+#: elementor-options/main-slider-one-option.php:6
+msgid "Slider Content"
+msgstr ""
+
+#: elementor-options/main-slider-one-option.php:44
+msgid "Button One Label"
+msgstr ""
+
+#: elementor-options/main-slider-one-option.php:54
+msgid "Button One Url"
+msgstr ""
+
+#: elementor-options/main-slider-one-option.php:70
+msgid "Button Two Label"
+msgstr ""
+
+#: elementor-options/main-slider-one-option.php:108
+#: includes/Widgets/MainSlider.php:15
+msgid "Main Slider"
+msgstr ""
+
+#: elementor-options/opening-one-option.php:5
+msgid "Offer Content"
+msgstr ""
+
+#: elementor-options/opening-one-option.php:45
+#: elementor-options/opening-one-option.php:46
+msgid "Add Date"
+msgstr ""
+
+#: elementor-options/opening-one-option.php:53
+msgid "Time"
+msgstr ""
+
+#: elementor-options/opening-one-option.php:55
+#: elementor-options/opening-one-option.php:56
+msgid "Add Time"
+msgstr ""
+
+#: elementor-options/opening-one-option.php:63
+msgid "Opening Time List"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:17
+msgid "Previous Text"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:19
+msgid "Add Previous Text"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:20
+msgid "Previous project"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:28
+msgid "Previous Project Title"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:30
+msgid "Add Previous Project Title"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:31
+#: elementor-options/pagination-one-option.php:82
+msgid "Filmor Experience"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:39
+msgid "Previous Icon"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:51
+msgid "Prev Url"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:67
+msgid "Next Text"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:69
+msgid "Add Next Text"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:70
+msgid "Next Project"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:79
+msgid "Next Project Title"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:81
+msgid "Add Next Project Title"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:90
+msgid "Next Icon"
+msgstr ""
+
+#: elementor-options/pagination-one-option.php:102
+msgid "Next Url"
+msgstr ""
+
+#: elementor-options/portfolio-eight-option.php:57
+#: elementor-options/portfolio-eight-option.php:60
+#: elementor-options/portfolio-five-option.php:33
+#: elementor-options/portfolio-five-option.php:36
+#: elementor-options/portfolio-four-option.php:32
+#: elementor-options/portfolio-four-option.php:35
+#: elementor-options/portfolio-one-option.php:58
+#: elementor-options/portfolio-seven-option.php:32
+#: elementor-options/portfolio-seven-option.php:35
+#: elementor-options/portfolio-six-option.php:32
+#: elementor-options/portfolio-six-option.php:35
+#: elementor-options/portfolio-three-option.php:60
+#: elementor-options/portfolio-three-option.php:63
+#: elementor-options/portfolio-two-option.php:118
+msgid "Tag Line"
+msgstr ""
+
+#: elementor-options/portfolio-eight-option.php:61
+#: elementor-options/portfolio-five-option.php:37
+#: elementor-options/portfolio-four-option.php:36
+#: elementor-options/portfolio-seven-option.php:36
+#: elementor-options/portfolio-six-option.php:36
+#: elementor-options/portfolio-three-option.php:64
+#: elementor-options/portfolio-two-option.php:122
+msgid "Creative"
+msgstr ""
+
+#: elementor-options/portfolio-eight-option.php:96
+#: elementor-options/portfolio-five-option.php:72
+#: elementor-options/portfolio-four-option.php:71
+#: elementor-options/portfolio-one-option.php:96
+#: elementor-options/portfolio-seven-option.php:71
+#: elementor-options/portfolio-six-option.php:71
+#: elementor-options/portfolio-three-option.php:99
+#: elementor-options/portfolio-two-option.php:156
+msgid "Portfolio List"
+msgstr ""
+
+#: elementor-options/portfolio-five-option.php:6
+#: elementor-options/portfolio-three-option.php:6
+msgid "Portfolio Content"
+msgstr ""
+
+#: elementor-options/portfolio-one-option.php:61
+#: elementor-options/portfolio-one-option.php:62
+#: elementor-options/portfolio-two-option.php:121
+msgid "Default Tag Line"
+msgstr ""
+
+#: elementor-options/pricing-one-option.php:6
+#: elementor-options/pricing-three-option.php:6
+#: elementor-options/pricing-two-option.php:6
+msgid "Pricing Content"
+msgstr ""
+
+#: elementor-options/pricing-one-option.php:54
+#: elementor-options/pricing-three-option.php:20
+#: elementor-options/pricing-two-option.php:73
+#: elementor-options/pricing-two-option.php:160
+msgid "Plan Title"
+msgstr ""
+
+#: elementor-options/pricing-one-option.php:57
+#: elementor-options/pricing-three-option.php:23
+#: elementor-options/pricing-two-option.php:76
+#: elementor-options/pricing-two-option.php:164
+msgid "Basic"
+msgstr ""
+
+#: elementor-options/pricing-one-option.php:64
+#: elementor-options/pricing-three-option.php:30
+#: elementor-options/pricing-two-option.php:83
+#: elementor-options/pricing-two-option.php:171
+msgid "Price"
+msgstr ""
+
+#: elementor-options/pricing-one-option.php:67
+#: elementor-options/pricing-three-option.php:33
+#: elementor-options/pricing-two-option.php:86
+#: elementor-options/pricing-two-option.php:174
+msgid "$9.99"
+msgstr ""
+
+#: elementor-options/pricing-one-option.php:74
+#: elementor-options/pricing-three-option.php:40
+#: elementor-options/pricing-two-option.php:93
+#: elementor-options/pricing-two-option.php:181
+msgid "Tag line"
+msgstr ""
+
+#: elementor-options/pricing-one-option.php:77
+#: elementor-options/pricing-three-option.php:43
+#: elementor-options/pricing-two-option.php:96
+#: elementor-options/pricing-two-option.php:184
+msgid "Per Month"
+msgstr ""
+
+#: elementor-options/pricing-one-option.php:84
+#: elementor-options/pricing-three-option.php:50
+#: elementor-options/pricing-two-option.php:103
+#: elementor-options/pricing-two-option.php:191
+msgid "Service List"
+msgstr ""
+
+#: elementor-options/pricing-one-option.php:96
+#: elementor-options/pricing-three-option.php:62
+#: elementor-options/pricing-two-option.php:115
+#: elementor-options/pricing-two-option.php:203
+msgid "Buy Now"
+msgstr ""
+
+#: elementor-options/pricing-one-option.php:120
+#: elementor-options/pricing-three-option.php:86
+msgid "Pricing List"
+msgstr ""
+
+#: elementor-options/pricing-two-option.php:51
+msgid "Monthly Heading"
+msgstr ""
+
+#: elementor-options/pricing-two-option.php:53
+#: elementor-options/pricing-two-option.php:54
+msgid "Monthly"
+msgstr ""
+
+#: elementor-options/pricing-two-option.php:61
+msgid "Yearly Heading"
+msgstr ""
+
+#: elementor-options/pricing-two-option.php:63
+#: elementor-options/pricing-two-option.php:64
+msgid "Yearly"
+msgstr ""
+
+#: elementor-options/pricing-two-option.php:140
+msgid "Monthly List"
+msgstr ""
+
+#: elementor-options/pricing-two-option.php:163
+msgid "Default Plan"
+msgstr ""
+
+#: elementor-options/pricing-two-option.php:228
+msgid "Yearly List"
+msgstr ""
+
+#: elementor-options/process-one-option.php:96
+#: elementor-options/process-two-option.php:81
+msgid "Process Lists"
+msgstr ""
+
+#: elementor-options/progress-bar-one-option.php:23
+msgid "Add Progress Nar title"
+msgstr ""
+
+#: elementor-options/progress-bar-one-option.php:24
+msgid "Counseling"
+msgstr ""
+
+#: elementor-options/progress-bar-one-option.php:34
+msgid "Progress Bar Count"
+msgstr ""
+
+#: elementor-options/progress-bar-one-option.php:54
+msgid "Progress Bar Lists"
+msgstr ""
+
+#: elementor-options/search-box-option.php:6
+msgid "Search Box Content"
+msgstr ""
+
+#: elementor-options/service-details-one-option.php:53
+msgid "Add date"
+msgstr ""
+
+#: elementor-options/service-details-one-option.php:77
+msgid "Date List"
+msgstr ""
+
+#: elementor-options/service-five-option.php:82
+#: elementor-options/service-four-option.php:84
+#: elementor-options/service-one-option.php:117
+#: elementor-options/service-seven-option.php:106
+#: elementor-options/service-six-option.php:82
+#: elementor-options/service-three-option.php:105
+#: elementor-options/service-two-option.php:142
+msgid "Service Lists"
+msgstr ""
+
+#: elementor-options/service-two-option.php:81
+msgid "Service Items"
+msgstr ""
+
+#: elementor-options/shop-option-two.php:36
+#: elementor-options/shop-option.php:37 elementor-options/woo-option.php:82
+#: elementor-options/woo-option.php:109
+msgid "Product Category"
+msgstr ""
+
+#: elementor-options/sidebar-call-action-two-option.php:6
+msgid "Email Part"
+msgstr ""
+
+#: elementor-options/sidebar-call-action-two-option.php:29
+#: elementor-options/sidebar-call-action-two-option.php:97
+msgid "Info Text"
+msgstr ""
+
+#: elementor-options/sidebar-call-action-two-option.php:32
+msgid "Get Answers<br>Quick"
+msgstr ""
+
+#: elementor-options/sidebar-call-action-two-option.php:40
+#: includes/Widgets/Login.php:190 includes/Widgets/Register.php:78
+#: includes/Widgets/Register.php:140
+msgid "Email Address"
+msgstr ""
+
+#: elementor-options/sidebar-call-action-two-option.php:74
+msgid "Call Part"
+msgstr ""
+
+#: elementor-options/sidebar-discount-option.php:28
+msgid "Add Tagline"
+msgstr ""
+
+#: elementor-options/sidebar-discount-option.php:30
+msgid "Default Tagline"
+msgstr ""
+
+#: elementor-options/sidebar-discount-option.php:84
+msgid "Front Image"
+msgstr ""
+
+#: elementor-options/subscribe-one-option.php:47
+#: elementor-options/subscribe-three-option.php:48
+#: elementor-options/subscribe-two-option.php:57
+msgid "Button Text"
+msgstr ""
+
+#: elementor-options/tab-one-option.php:25
+msgid "Individual Therapy"
+msgstr ""
+
+#: elementor-options/tab-one-option.php:45
+msgid "Feature"
+msgstr ""
+
+#: elementor-options/tab-one-option.php:48
+msgid "Add Feature"
+msgstr ""
+
+#: elementor-options/tab-one-option.php:49
+msgid ""
+"<li><div class=\"icon\"><span class=\"fa fa-check\"></span></div><div "
+"class=\"text\"><p>Nsectetur cing elit</p></div></li>"
+msgstr ""
+
+#: elementor-options/team-five-option.php:53
+msgid "Add Highlighted"
+msgstr ""
+
+#: elementor-options/team-five-option.php:65
+#: elementor-options/team-five-option.php:75 includes/Widgets/Features.php:15
+msgid "Features"
+msgstr ""
+
+#: elementor-options/team-five-option.php:90
+msgid "Digital Marketing"
+msgstr ""
+
+#: elementor-options/team-five-option.php:97
+msgid "Count"
+msgstr ""
+
+#: elementor-options/team-five-option.php:117
+msgid "Progressbar"
+msgstr ""
+
+#: elementor-options/team-four-option.php:21
+#: elementor-options/team-one-option.php:45
+#: elementor-options/team-three-option.php:21
+#: elementor-options/team-two-option.php:45
+msgid "Michale smith"
+msgstr ""
+
+#: elementor-options/team-four-option.php:31
+#: elementor-options/team-four-option.php:34
+#: elementor-options/team-one-option.php:55
+#: elementor-options/team-one-option.php:58
+#: elementor-options/team-three-option.php:31
+#: elementor-options/team-three-option.php:34
+#: elementor-options/team-two-option.php:55
+#: elementor-options/team-two-option.php:58
+#: elementor-options/testimonial-five-option.php:71
+#: elementor-options/testimonial-four-option.php:58
+#: elementor-options/testimonial-one-option.php:56
+#: elementor-options/testimonial-six-option.php:61
+#: elementor-options/testimonial-three-option.php:55
+#: elementor-options/testimonial-two-option.php:92
+msgid "Designation"
+msgstr ""
+
+#: elementor-options/team-four-option.php:59
+#: elementor-options/team-one-option.php:83
+#: elementor-options/team-three-option.php:59
+#: elementor-options/team-two-option.php:83
+msgid "Social NetWork"
+msgstr ""
+
+#: elementor-options/team-four-option.php:82
+#: elementor-options/team-one-option.php:106
+#: elementor-options/team-three-option.php:82
+#: elementor-options/team-two-option.php:106 includes/Widgets/Team.php:15
+msgid "Team"
+msgstr ""
+
+#: elementor-options/testimonial-five-option.php:50
+msgid "Awesome Summary"
+msgstr ""
+
+#: elementor-options/testimonial-five-option.php:61
+#: elementor-options/testimonial-four-option.php:48
+#: elementor-options/testimonial-one-option.php:46
+#: elementor-options/testimonial-six-option.php:51
+#: elementor-options/testimonial-three-option.php:45
+#: elementor-options/testimonial-two-option.php:82
+msgid "Kevin martin"
+msgstr ""
+
+#: elementor-options/testimonial-five-option.php:73
+#: elementor-options/testimonial-four-option.php:60
+#: elementor-options/testimonial-one-option.php:58
+#: elementor-options/testimonial-six-option.php:63
+#: elementor-options/testimonial-three-option.php:57
+#: elementor-options/testimonial-two-option.php:94
+msgid "Customer"
+msgstr ""
+
+#: elementor-options/testimonial-five-option.php:81
+#: elementor-options/testimonial-four-option.php:78
+#: elementor-options/testimonial-one-option.php:75
+#: elementor-options/testimonial-six-option.php:71
+#: elementor-options/testimonial-three-option.php:65
+#: elementor-options/testimonial-two-option.php:111
+msgid "Testimonial"
+msgstr ""
+
+#: elementor-options/testimonial-five-option.php:83
+#: elementor-options/testimonial-four-option.php:80
+#: elementor-options/testimonial-one-option.php:77
+#: elementor-options/testimonial-six-option.php:73
+#: elementor-options/testimonial-three-option.php:67
+#: elementor-options/testimonial-two-option.php:113
+msgid "Default Testimonial Content"
+msgstr ""
+
+#: elementor-options/testimonial-five-option.php:90
+#: elementor-options/testimonial-one-option.php:84
+#: elementor-options/testimonial-three-option.php:74
+msgid "Average Rating"
+msgstr ""
+
+#: elementor-options/testimonial-five-option.php:146
+#: elementor-options/testimonial-three-option.php:104
+msgid "Testimonial Item"
+msgstr ""
+
+#: elementor-options/testimonial-four-option.php:87
+#: elementor-options/testimonial-six-option.php:80
+#: elementor-options/testimonial-two-option.php:120
+msgid "Rating"
+msgstr ""
+
+#: elementor-options/testimonial-four-option.php:116
+msgid "Quite Image"
+msgstr ""
+
+#: elementor-options/testimonial-four-option.php:125
+#: elementor-options/testimonial-one-option.php:122
+#: elementor-options/testimonial-six-option.php:119
+#: elementor-options/testimonial-two-option.php:158
+msgid "Testimonial Items"
+msgstr ""
+
+#: elementor-options/testimonial-one-option.php:113
+msgid "Navigation Image"
+msgstr ""
+
+#: elementor-options/testimonial-six-option.php:109
+msgid "shape"
+msgstr ""
+
+#: elementor-options/testimonial-two-option.php:170
+msgid "Background Image "
+msgstr ""
+
+#: elementor-options/video-one-option.php:29
+msgid "Rounded text"
+msgstr ""
+
+#: elementor-options/video-one-option.php:31
+msgid "Add rounded text"
+msgstr ""
+
+#: elementor-options/video-one-option.php:32
+msgid "Default Rounded text"
+msgstr ""
+
+#: elementor-options/video-three-option.php:57
+msgid "Make an Appointment"
+msgstr ""
+
+#: elementor-options/video-three-option.php:99
+msgid "Family Problems"
+msgstr ""
+
+#: elementor-options/video-two-option.php:69
+msgid "Video Title"
+msgstr ""
+
+#: elementor-options/video-two-option.php:71
+msgid "Add Video Title"
+msgstr ""
+
+#: elementor-options/video-two-option.php:90
+msgid "Shape Image"
+msgstr ""
+
+#: elementor-options/woo-option.php:6
+msgid "Section Header"
+msgstr ""
+
+#: elementor-options/woo-option.php:94
+msgid "Enable Filter"
+msgstr ""
+
+#: elementor-options/woo-option.php:96
+msgid "Show"
+msgstr ""
+
+#: elementor-options/woo-option.php:97
+msgid "Hide"
+msgstr ""
+
+#: includes/Customizer.php:27
+msgid "General Settings"
+msgstr ""
+
+#: includes/Customizer.php:138
+msgid "Color Settings"
+msgstr ""
+
+#: includes/Customizer.php:149
+msgid "Blog Layout"
+msgstr ""
+
+#: includes/Customizer.php:171
+msgid "Shop Layout"
+msgstr ""
+
+#: includes/Customizer.php:215
+msgid "Header Settings"
+msgstr ""
+
+#: includes/Customizer.php:410
+msgid "Login/Register Settings"
+msgstr ""
+
+#: includes/Customizer.php:440
+msgid "404 Settings"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:19 includes/Metaboxes/Post.php:20
+msgid "General Options"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:26
+msgid "Enable Custom Header"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:30 includes/Metaboxes/Page.php:52
+#: includes/Metaboxes/Page.php:76 includes/Metaboxes/Page.php:87
+#: includes/Metaboxes/Page.php:125 includes/Metaboxes/Page.php:136
+msgid "On"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:31 includes/Metaboxes/Page.php:53
+#: includes/Metaboxes/Page.php:77 includes/Metaboxes/Page.php:88
+#: includes/Metaboxes/Page.php:126 includes/Metaboxes/Page.php:137
+msgid "Off"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:37
+msgid "Select Custom Header"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:48
+msgid "Enable Custom Footer"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:59
+msgid "Select Custom Footer"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:71
+msgid "Show Page Banner"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:82
+msgid "Enable BreadCrumb"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:98
+msgid "Header Title"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:108 includes/Metaboxes/Post.php:27
+msgid "Header Image"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:120
+msgid "Enable RTL Mode"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:131
+msgid "Enable Boxed Layout"
+msgstr ""
+
+#: includes/Metaboxes/Page.php:150
+msgid "Color Options"
+msgstr ""
+
+#: includes/SidebarWidget/BlogCategories.php:16
+msgid "Blog Categories Widget"
+msgstr ""
+
+#: includes/SidebarWidget/BlogCategories.php:17
+msgid "A custom widget for displaying Categories."
+msgstr ""
+
+#: includes/SidebarWidget/BlogCategories.php:40
+msgid "Categories"
+msgstr ""
+
+#: includes/SidebarWidget/BlogCategories.php:46
+#: includes/SidebarWidget/RecentPost.php:65
+msgid "Title:"
+msgstr ""
+
+#: includes/SidebarWidget/BlogCategories.php:51
+msgid "Number of Categories:"
+msgstr ""
+
+#: includes/SidebarWidget/RecentPost.php:16
+msgid "Custom Recent Posts"
+msgstr ""
+
+#: includes/SidebarWidget/RecentPost.php:17
+msgid ""
+"A custom widget for displaying recent posts with filtering, ordering, and "
+"category options."
+msgstr ""
+
+#: includes/SidebarWidget/RecentPost.php:56
+msgid "Recent Posts"
+msgstr ""
+
+#: includes/SidebarWidget/RecentPost.php:70
+msgid "Number of Posts:"
+msgstr ""
+
+#: includes/SidebarWidget/RecentPost.php:74
+msgid "Post Title Word Limit:"
+msgstr ""
+
+#: includes/SidebarWidget/RecentPost.php:78
+msgid "Order By:"
+msgstr ""
+
+#: includes/SidebarWidget/RecentPost.php:85
+msgid "Order:"
+msgstr ""
+
+#: includes/SidebarWidget/RecentPost.php:87
+msgid "Descending"
+msgstr ""
+
+#: includes/SidebarWidget/RecentPost.php:88
+msgid "Ascending"
+msgstr ""
+
+#: includes/SidebarWidget/RecentPost.php:92
+msgid "Category Filter:"
+msgstr ""
+
+#: includes/Utility.php:30
+msgid "User name or email already exit"
+msgstr ""
+
+#: includes/Utility.php:46
+msgid "Please fill up all field"
+msgstr ""
+
+#: includes/Utility.php:51
+msgid "Please read term and condition and check it"
+msgstr ""
+
+#: includes/Utility.php:69
+msgid "Registration Successful"
+msgstr ""
+
+#: includes/Utility.php:95
+msgid "Logged In Successfully"
+msgstr ""
+
+#: includes/Widgets/About.php:15
+msgid "About"
+msgstr ""
+
+#: includes/Widgets/About.php:33 includes/Widgets/Award.php:33
+#: includes/Widgets/Banner.php:33 includes/Widgets/Benefit.php:33
+#: includes/Widgets/Blog.php:33 includes/Widgets/CallToAction.php:33
+#: includes/Widgets/Certificate.php:33 includes/Widgets/ContactForm.php:33
+#: includes/Widgets/ContactInfo.php:34 includes/Widgets/Counter.php:34
+#: includes/Widgets/ErrorPage.php:33 includes/Widgets/Faq.php:34
+#: includes/Widgets/Features.php:33 includes/Widgets/FooterContact.php:34
+#: includes/Widgets/FooterCopyright.php:34
+#: includes/Widgets/FooterNavMenu.php:34
+#: includes/Widgets/FooterSubscribe.php:33 includes/Widgets/FooterTop.php:34
+#: includes/Widgets/Funfact.php:34 includes/Widgets/Gallery.php:34
+#: includes/Widgets/GoogleMaps.php:35 includes/Widgets/Heading.php:34
+#: includes/Widgets/IconBox.php:34 includes/Widgets/ImageBox.php:33
+#: includes/Widgets/Login.php:33 includes/Widgets/MainSlider.php:33
+#: includes/Widgets/NewConcept.php:34 includes/Widgets/Pagination.php:33
+#: includes/Widgets/Portfolio.php:34 includes/Widgets/Pricing.php:33
+#: includes/Widgets/Process.php:34 includes/Widgets/ProgressBar.php:33
+#: includes/Widgets/Register.php:33 includes/Widgets/SearchBox.php:33
+#: includes/Widgets/Service.php:33 includes/Widgets/Shape.php:34
+#: includes/Widgets/Shop.php:34 includes/Widgets/SidebarCallToAction.php:34
+#: includes/Widgets/SidebarCaseInfo.php:34
+#: includes/Widgets/SidebarDownload.php:34
+#: includes/Widgets/SidebarNavmenu.php:34 includes/Widgets/Sponsors.php:34
+#: includes/Widgets/Subscribe.php:33 includes/Widgets/Tab.php:33
+#: includes/Widgets/Team.php:33 includes/Widgets/Testimonials.php:35
+#: includes/Widgets/Video.php:34
+msgid "Layout"
+msgstr ""
+
+#: includes/Widgets/About.php:41 includes/Widgets/Award.php:41
+#: includes/Widgets/Banner.php:41 includes/Widgets/Benefit.php:41
+#: includes/Widgets/Blog.php:41 includes/Widgets/CallToAction.php:41
+#: includes/Widgets/Certificate.php:41 includes/Widgets/ContactForm.php:41
+#: includes/Widgets/ContactInfo.php:42 includes/Widgets/Counter.php:42
+#: includes/Widgets/ErrorPage.php:41 includes/Widgets/Faq.php:42
+#: includes/Widgets/Features.php:41 includes/Widgets/FooterContact.php:42
+#: includes/Widgets/FooterCopyright.php:42
+#: includes/Widgets/FooterNavMenu.php:42
+#: includes/Widgets/FooterSubscribe.php:41 includes/Widgets/FooterTop.php:42
+#: includes/Widgets/Funfact.php:42 includes/Widgets/Gallery.php:42
+#: includes/Widgets/GoogleMaps.php:43 includes/Widgets/Header.php:41
+#: includes/Widgets/Heading.php:42 includes/Widgets/HomeShowCase.php:42
+#: includes/Widgets/IconBox.php:42 includes/Widgets/ImageBox.php:41
+#: includes/Widgets/Login.php:41 includes/Widgets/MainSlider.php:41
+#: includes/Widgets/NewConcept.php:42 includes/Widgets/Pagination.php:41
+#: includes/Widgets/Portfolio.php:42 includes/Widgets/Pricing.php:41
+#: includes/Widgets/Process.php:42 includes/Widgets/ProgressBar.php:41
+#: includes/Widgets/Register.php:41 includes/Widgets/SearchBox.php:41
+#: includes/Widgets/Service.php:41 includes/Widgets/Shape.php:42
+#: includes/Widgets/Shop.php:42 includes/Widgets/SidebarCallToAction.php:42
+#: includes/Widgets/SidebarCaseInfo.php:42
+#: includes/Widgets/SidebarDownload.php:42
+#: includes/Widgets/SidebarNavmenu.php:42 includes/Widgets/Sponsors.php:42
+#: includes/Widgets/Subscribe.php:41 includes/Widgets/Tab.php:41
+#: includes/Widgets/Team.php:41 includes/Widgets/Testimonials.php:43
+#: includes/Widgets/Video.php:42
+msgid "Select Layout"
+msgstr ""
+
+#: includes/Widgets/About.php:45 includes/Widgets/Award.php:45
+#: includes/Widgets/Banner.php:45 includes/Widgets/Benefit.php:45
+#: includes/Widgets/Blog.php:45 includes/Widgets/CallToAction.php:45
+#: includes/Widgets/Certificate.php:45 includes/Widgets/ContactForm.php:45
+#: includes/Widgets/ContactInfo.php:46 includes/Widgets/Counter.php:46
+#: includes/Widgets/ErrorPage.php:45 includes/Widgets/Faq.php:46
+#: includes/Widgets/Features.php:45 includes/Widgets/FooterContact.php:46
+#: includes/Widgets/FooterCopyright.php:46
+#: includes/Widgets/FooterNavMenu.php:46
+#: includes/Widgets/FooterSubscribe.php:45 includes/Widgets/FooterTop.php:46
+#: includes/Widgets/Funfact.php:46 includes/Widgets/Gallery.php:46
+#: includes/Widgets/GoogleMaps.php:47 includes/Widgets/Header.php:45
+#: includes/Widgets/Heading.php:46 includes/Widgets/HomeShowCase.php:46
+#: includes/Widgets/IconBox.php:46 includes/Widgets/ImageBox.php:45
+#: includes/Widgets/Login.php:45 includes/Widgets/MainSlider.php:45
+#: includes/Widgets/NewConcept.php:46 includes/Widgets/Pagination.php:45
+#: includes/Widgets/Portfolio.php:46 includes/Widgets/Pricing.php:45
+#: includes/Widgets/Process.php:46 includes/Widgets/ProgressBar.php:45
+#: includes/Widgets/Register.php:45 includes/Widgets/SearchBox.php:45
+#: includes/Widgets/Service.php:45 includes/Widgets/Shape.php:46
+#: includes/Widgets/Shop.php:46 includes/Widgets/SidebarCallToAction.php:46
+#: includes/Widgets/SidebarCaseInfo.php:46
+#: includes/Widgets/SidebarDownload.php:46
+#: includes/Widgets/SidebarNavmenu.php:46 includes/Widgets/Sponsors.php:46
+#: includes/Widgets/Subscribe.php:45 includes/Widgets/Tab.php:45
+#: includes/Widgets/Team.php:45 includes/Widgets/Testimonials.php:47
+#: includes/Widgets/Video.php:46
+msgid "Layout One"
+msgstr ""
+
+#: includes/Widgets/About.php:46 includes/Widgets/Banner.php:46
+#: includes/Widgets/Blog.php:46 includes/Widgets/CallToAction.php:46
+#: includes/Widgets/ContactForm.php:46 includes/Widgets/Faq.php:47
+#: includes/Widgets/Features.php:46 includes/Widgets/FooterCopyright.php:47
+#: includes/Widgets/Funfact.php:47 includes/Widgets/Gallery.php:47
+#: includes/Widgets/GoogleMaps.php:48 includes/Widgets/Header.php:46
+#: includes/Widgets/HomeShowCase.php:47 includes/Widgets/IconBox.php:47
+#: includes/Widgets/ImageBox.php:46 includes/Widgets/MainSlider.php:46
+#: includes/Widgets/NewConcept.php:47 includes/Widgets/Portfolio.php:47
+#: includes/Widgets/Pricing.php:46 includes/Widgets/Process.php:47
+#: includes/Widgets/Service.php:46 includes/Widgets/Shape.php:47
+#: includes/Widgets/Shop.php:47 includes/Widgets/SidebarCallToAction.php:47
+#: includes/Widgets/Sponsors.php:47 includes/Widgets/Subscribe.php:46
+#: includes/Widgets/Team.php:46 includes/Widgets/Testimonials.php:48
+#: includes/Widgets/Video.php:47
+msgid "Layout Two"
+msgstr ""
+
+#: includes/Widgets/About.php:47 includes/Widgets/Banner.php:47
+#: includes/Widgets/Blog.php:47 includes/Widgets/ContactForm.php:47
+#: includes/Widgets/Funfact.php:48 includes/Widgets/Gallery.php:48
+#: includes/Widgets/Header.php:47 includes/Widgets/MainSlider.php:47
+#: includes/Widgets/Portfolio.php:48 includes/Widgets/Pricing.php:47
+#: includes/Widgets/Service.php:47 includes/Widgets/Sponsors.php:48
+#: includes/Widgets/Subscribe.php:47 includes/Widgets/Team.php:47
+#: includes/Widgets/Testimonials.php:49
+msgid "Layout Three"
+msgstr ""
+
+#: includes/Widgets/About.php:48 includes/Widgets/Blog.php:48
+#: includes/Widgets/ContactForm.php:48 includes/Widgets/Funfact.php:49
+#: includes/Widgets/Gallery.php:49 includes/Widgets/Header.php:48
+#: includes/Widgets/Portfolio.php:49 includes/Widgets/Service.php:48
+#: includes/Widgets/Team.php:48 includes/Widgets/Testimonials.php:50
+msgid "Layout Four"
+msgstr ""
+
+#: includes/Widgets/About.php:49 includes/Widgets/Gallery.php:50
+#: includes/Widgets/Portfolio.php:50 includes/Widgets/Service.php:49
+#: includes/Widgets/Team.php:49 includes/Widgets/Testimonials.php:51
+msgid "Layout Five"
+msgstr ""
+
+#: includes/Widgets/About.php:50 includes/Widgets/Portfolio.php:51
+#: includes/Widgets/Service.php:50 includes/Widgets/Testimonials.php:52
+msgid "Layout Six"
+msgstr ""
+
+#: includes/Widgets/About.php:51 includes/Widgets/Portfolio.php:52
+#: includes/Widgets/Service.php:51
+msgid "Layout Seven"
+msgstr ""
+
+#: includes/Widgets/About.php:52 includes/Widgets/Portfolio.php:53
+msgid "Layout Eight"
+msgstr ""
+
+#: includes/Widgets/About.php:53
+msgid "Layout Nine"
+msgstr ""
+
+#: includes/Widgets/About.php:54
+msgid "Layout Ten"
+msgstr ""
+
+#: includes/Widgets/About.php:55
+msgid "Layout Eleven"
+msgstr ""
+
+#: includes/Widgets/About.php:56
+msgid "Layout Twelve"
+msgstr ""
+
+#: includes/Widgets/About.php:57
+msgid "Layout Thirteen"
+msgstr ""
+
+#: includes/Widgets/About.php:58
+msgid "Layout Fourteen"
+msgstr ""
+
+#: includes/Widgets/Award.php:15
+msgid "Award"
+msgstr ""
+
+#: includes/Widgets/Banner.php:15
+msgid "Banner"
+msgstr ""
+
+#: includes/Widgets/Benefit.php:15
+msgid "Benefit"
+msgstr ""
+
+#: includes/Widgets/Blog.php:15
+msgid "Blog"
+msgstr ""
+
+#: includes/Widgets/CallToAction.php:15
+msgid "Call To Action"
+msgstr ""
+
+#: includes/Widgets/Certificate.php:15
+msgid "Certificate"
+msgstr ""
+
+#: includes/Widgets/Counter.php:15
+msgid "Counter"
+msgstr ""
+
+#: includes/Widgets/ErrorPage.php:15
+msgid "Error Page"
+msgstr ""
+
+#: includes/Widgets/FooterContact.php:15
+msgid "Footer Contact"
+msgstr ""
+
+#: includes/Widgets/FooterCopyright.php:15
+msgid "Footer CopyRight"
+msgstr ""
+
+#: includes/Widgets/FooterNavMenu.php:15
+msgid "Footer Nav Menus"
+msgstr ""
+
+#: includes/Widgets/FooterSubscribe.php:15
+msgid "Footer Subscribe"
+msgstr ""
+
+#: includes/Widgets/FooterTop.php:15
+msgid "Footer Top"
+msgstr ""
+
+#: includes/Widgets/FooterTop.php:47
+msgid "Layout Top"
+msgstr ""
+
+#: includes/Widgets/Funfact.php:15
+msgid "Funfact"
+msgstr ""
+
+#: includes/Widgets/GoogleMaps.php:16
+msgid "Google Maps"
+msgstr ""
+
+#: includes/Widgets/Header.php:15
+msgid "Header"
+msgstr ""
+
+#: includes/Widgets/Header.php:33
+msgid "Layout Type"
+msgstr ""
+
+#: includes/Widgets/Heading.php:15 includes/Widgets/HomeShowCase.php:59
+#: includes/Widgets/HomeShowCase.php:62
+msgid "Heading"
+msgstr ""
+
+#: includes/Widgets/HomeShowCase.php:15
+msgid "Home ShowCase"
+msgstr ""
+
+#: includes/Widgets/HomeShowCase.php:83
+msgid "Multi Page Title"
+msgstr ""
+
+#: includes/Widgets/HomeShowCase.php:86
+msgid "Multi Page"
+msgstr ""
+
+#: includes/Widgets/HomeShowCase.php:110
+msgid "One Page Title"
+msgstr ""
+
+#: includes/Widgets/HomeShowCase.php:113
+msgid "One Page"
+msgstr ""
+
+#: includes/Widgets/HomeShowCase.php:137
+msgid "Mega Menu List"
+msgstr ""
+
+#: includes/Widgets/IconBox.php:15
+msgid "Icon Box"
+msgstr ""
+
+#: includes/Widgets/ImageBox.php:15
+msgid "Image Box"
+msgstr ""
+
+#: includes/Widgets/Login.php:15 includes/Widgets/Login.php:132
+msgid "Login"
+msgstr ""
+
+#: includes/Widgets/Login.php:55
+msgid "Demo Access Content"
+msgstr ""
+
+#: includes/Widgets/Login.php:66
+msgid "Demo Content"
+msgstr ""
+
+#: includes/Widgets/Login.php:68
+msgid "Default "
+msgstr ""
+
+#: includes/Widgets/Login.php:79
+msgid "Login Content"
+msgstr ""
+
+#: includes/Widgets/Login.php:92
+msgid "Login "
+msgstr ""
+
+#: includes/Widgets/Login.php:100
+msgid "Placeholder for username"
+msgstr ""
+
+#: includes/Widgets/Login.php:102
+msgid "Username or Email Address* "
+msgstr ""
+
+#: includes/Widgets/Login.php:110 includes/Widgets/Login.php:198
+#: includes/Widgets/Register.php:86 includes/Widgets/Register.php:148
+msgid "Placeholder for Password"
+msgstr ""
+
+#: includes/Widgets/Login.php:112 includes/Widgets/Login.php:200
+#: includes/Widgets/Register.php:88 includes/Widgets/Register.php:150
+msgid "Password* "
+msgstr ""
+
+#: includes/Widgets/Login.php:120
+msgid "Remember Me Text"
+msgstr ""
+
+#: includes/Widgets/Login.php:122
+msgid "Remember Me?"
+msgstr ""
+
+#: includes/Widgets/Login.php:130
+msgid "Login Button Text"
+msgstr ""
+
+#: includes/Widgets/Login.php:140
+msgid "Forgot Password Text"
+msgstr ""
+
+#: includes/Widgets/Login.php:142
+msgid "Forgot your Password?"
+msgstr ""
+
+#: includes/Widgets/Login.php:150
+msgid "Forgot Password Url"
+msgstr ""
+
+#: includes/Widgets/Login.php:180 includes/Widgets/Register.php:68
+#: includes/Widgets/Register.php:130
+msgid "Register "
+msgstr ""
+
+#: includes/Widgets/Login.php:188 includes/Widgets/Register.php:76
+#: includes/Widgets/Register.php:138
+msgid "Email Placeholder"
+msgstr ""
+
+#: includes/Widgets/Login.php:208 includes/Widgets/Register.php:96
+#: includes/Widgets/Register.php:158
+msgid "Privacy Text"
+msgstr ""
+
+#: includes/Widgets/Login.php:210 includes/Widgets/Register.php:98
+#: includes/Widgets/Register.php:160
+msgid "I accept company <a href=\"#\">privacy policy</a>."
+msgstr ""
+
+#: includes/Widgets/Login.php:218 includes/Widgets/Register.php:106
+#: includes/Widgets/Register.php:168
+msgid "Register Button Text"
+msgstr ""
+
+#: includes/Widgets/Login.php:220 includes/Widgets/Register.php:15
+#: includes/Widgets/Register.php:108 includes/Widgets/Register.php:170
+msgid "Register"
+msgstr ""
+
+#: includes/Widgets/NewConcept.php:15
+msgid "New Concept"
+msgstr ""
+
+#: includes/Widgets/Pagination.php:15
+msgid "Pagination"
+msgstr ""
+
+#: includes/Widgets/Portfolio.php:15
+msgid "Portfolio"
+msgstr ""
+
+#: includes/Widgets/Pricing.php:15
+msgid "Pricing"
+msgstr ""
+
+#: includes/Widgets/Process.php:15
+msgid "Work Process"
+msgstr ""
+
+#: includes/Widgets/ProgressBar.php:15
+msgid "Progress Bar"
+msgstr ""
+
+#: includes/Widgets/SearchBox.php:15
+msgid "Search Box"
+msgstr ""
+
+#: includes/Widgets/Service.php:15
+msgid "Service"
+msgstr ""
+
+#: includes/Widgets/Shop.php:15
+msgid "Shop"
+msgstr ""
+
+#: includes/Widgets/SidebarCallToAction.php:15
+msgid "Sidebar Call To Action"
+msgstr ""
+
+#: includes/Widgets/SidebarCaseInfo.php:15
+#: includes/Widgets/SidebarCaseInfo.php:88
+msgid "Portfolio Info"
+msgstr ""
+
+#: includes/Widgets/SidebarCaseInfo.php:70
+msgid "Date:"
+msgstr ""
+
+#: includes/Widgets/SidebarCaseInfo.php:80
+msgid "23 July 2023"
+msgstr ""
+
+#: includes/Widgets/SidebarDownload.php:15
+msgid "Sidebar Download"
+msgstr ""
+
+#: includes/Widgets/SidebarDownload.php:67
+msgid "Project agreement form"
+msgstr ""
+
+#: includes/Widgets/SidebarDownload.php:77
+msgid "File Url"
+msgstr ""
+
+#: includes/Widgets/SidebarDownload.php:93
+msgid "File Size"
+msgstr ""
+
+#: includes/Widgets/SidebarDownload.php:95
+msgid "3.9KB"
+msgstr ""
+
+#: includes/Widgets/SidebarNavmenu.php:15
+msgid "Sidebar Nav Menus"
+msgstr ""
+
+#: includes/Widgets/SidebarNavmenu.php:66
+msgid "Widget Title"
+msgstr ""
+
+#: includes/Widgets/SidebarNavmenu.php:68
+msgid "ALL SERVICES"
+msgstr ""
+
+#: includes/Widgets/SidebarNavmenu.php:82
+msgid "Search Engine Optimization"
+msgstr ""
+
+#: includes/Widgets/SidebarNavmenu.php:118
+msgid "Nav Items"
+msgstr ""
+
+#: includes/Widgets/Sponsors.php:15
+msgid "Sponsors"
+msgstr ""
+
+#: includes/Widgets/Tab.php:15
+msgid "Tab"
+msgstr ""
+
+#: includes/Widgets/Testimonials.php:15
+msgid "Testimonials"
+msgstr ""
+
+#: includes/Widgets/Video.php:15
+msgid "Video"
+msgstr ""
+
+#: nionx-addon.php:241
+msgid "<strong>Error:</strong>Please use valid userName or password"
+msgstr ""
+
+#: nionx-addon.php:369
+msgid "Nionx Addon"
+msgstr ""
+
+#: post-templates/single-portfolio.php:54
+msgid "Previous"
+msgstr ""
+
+#: post-templates/single-portfolio.php:59
+msgid "Next"
+msgstr ""
+
+#: post-templates/single-service.php:36
+msgid "Add Contact Title"
+msgstr ""
+
+#: post-templates/single-service.php:38
+msgid "666 888 000"
+msgstr ""
+
+#: post-templates/single-service.php:39
+msgid "Call Us Anytime"
+msgstr ""

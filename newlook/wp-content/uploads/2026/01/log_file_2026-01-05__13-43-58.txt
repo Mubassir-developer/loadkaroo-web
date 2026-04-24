@@ -1,0 +1,98 @@
+
+---Downloaded files---
+The import files for: Nionx Demo Import were successfully downloaded!
+Initial max execution time = 360
+Files info:
+Site URL = https://newlook.loadkaroo.com
+Data file = /home/u505566271/domains/loadkaroo.com/public_html/newlook/wp-content/themes/nionx/inc/demo-data/sample-data.xml
+Widget file = /home/u505566271/domains/loadkaroo.com/public_html/newlook/wp-content/themes/nionx/inc/demo-data/widgets.wie
+Customizer file = /home/u505566271/domains/loadkaroo.com/public_html/newlook/wp-content/themes/nionx/inc/demo-data/customizer.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing widgets---
+Sidebar : 
+
+Block - No Title - Imported
+Custom Recent Posts - Recent Posts - Imported
+Blog Categories Widget - Categories - Imported
+Block - No Title - Imported
+Block - No Title - Imported
+
+Shop Sidebar : 
+
+Block - No Title - Imported
+Block - No Title - Imported
+Blog Categories Widget - Categories - Imported
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+
